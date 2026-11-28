@@ -1,0 +1,8 @@
+source,url,series,licence / terms,redistributed here
+General Statistics Office / National Statistics Office of Vietnam (NSO),https://www.nso.gov.vn,"GDP first and latest estimates and release dates, IIP, retail sales, monthly report release dates",Published official statistics; cite NSO (authors: confirm NSO reuse terms before release),yes
+International Monetary Fund data portal,https://data.imf.org,"CPI, merchandise trade",IMF terms of use (free reuse with attribution),yes
+World Bank Global Economic Monitor,https://databank.worldbank.org/source/global-economic-monitor-(gem),"Trade back-fill, stock index back-fill, ASEAN series",CC BY 4.0,yes
+FRED / U.S. Energy Information Administration,https://fred.stlouisfed.org/series/DCOILBRENTEU,Brent price,Public domain (EIA),yes
+VNDirect dchart API,https://dchart-api.vndirect.com.vn/dchart/history,VN-Index daily closes,Third-party terms,no (downloaded by scripts/01)
+Yahoo Finance,https://finance.yahoo.com/quote/VND=X,USD/VND daily rate,Third-party terms,no (downloaded by scripts/01)
+FRED / CBOE,https://fred.stlouisfed.org/series/VIXCLS,VIX,Copyrighted by CBOE; use subject to FRED and CBOE terms,no (downloaded by scripts/01)

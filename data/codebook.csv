@@ -1,0 +1,23 @@
+file,variable,description,unit,source,notes
+monthly_official.csv,month,Reference month,YYYY-MM,,2013-01 to 2026-11
+monthly_official.csv,iip_yoy_nso_first,"Industrial production index, year-on-year, first published estimate",%,NSO monthly socio-economic reports,Quarter-end months are often not published separately; a few months are inferred (see flag)
+monthly_official.csv,iip_yoy_imputed_flag,1 if iip_yoy_nso_first was inferred rather than read directly from the report,0/1,,
+monthly_official.csv,retail_yoy_nso_first,"Total retail sales of goods and consumer services (current prices), year-on-year, first published estimate",%,NSO monthly socio-economic reports,
+monthly_official.csv,exports_yoy,"Merchandise exports in USD, year-on-year",%,"IMF International Trade in Goods, spliced with World Bank GEM and NSO first estimates",
+monthly_official.csv,imports_yoy,"Merchandise imports in USD, year-on-year",%,"IMF International Trade in Goods, spliced with World Bank GEM and NSO first estimates",
+monthly_official.csv,cpi_yoy,"Consumer price index, year-on-year",%,IMF CPI; latest month from NSO press release,See cpi_yoy_source
+monthly_official.csv,cpi_yoy_source,Source of cpi_yoy for the month,,,
+monthly_official.csv,brent_usd,"Brent crude oil price, monthly mean of daily prices",USD/barrel,FRED DCOILBRENTEU (U.S. EIA),
+monthly_official.csv,stock_index_gem,"Vietnam stock market index, monthly",index,World Bank Global Economic Monitor,Used only to back-fill the VN-Index before August 2017 (scripts/01)
+monthly_official.csv,nso_report_release_date,Publication date of the NSO monthly report for the reference month (release-consistent information set),date,nso.gov.vn,Missing dates are imputed by vnrt.data.make_calendar
+monthly_market.csv (downloaded),vnindex_yoy,"VN-Index, monthly mean of daily closes, year-on-year",%,VNDirect dchart API; World Bank GEM back-fill,Not redistributed; built by scripts/01_download_market_data.py
+monthly_market.csv (downloaded),usdvnd_yoy,"USD/VND market rate, monthly mean of daily closes, year-on-year",%,Yahoo Finance VND=X,Not redistributed; built by scripts/01_download_market_data.py
+monthly_market.csv (downloaded),vix,"CBOE VIX, monthly mean of daily values",index points,FRED VIXCLS (CBOE),Not redistributed; built by scripts/01_download_market_data.py
+gdp_quarterly.csv,quarter,Reference quarter,YYYYQn,,2011Q1 to 2026Q3
+gdp_quarterly.csv,gdp_yoy_first,"Real GDP growth, year-on-year, first published estimate",%,NSO quarterly socio-economic reports,Available from 2014Q1
+gdp_quarterly.csv,first_release_date,Publication date of the first estimate,date,NSO quarterly socio-economic reports,
+gdp_quarterly.csv,gdp_yoy_latest,"Real GDP growth, year-on-year, latest published vintage (as of November 2026)",%,NSO reports,Main target in the paper
+gdp_quarterly.csv,revision_pp,gdp_yoy_latest minus gdp_yoy_first,percentage points,,
+monthly_report_release_calendar.csv,reference_month / nso_release_date / lag_days,Publication date of each NSO monthly report (154 reports) and its lag relative to the end of the reference month,date / days,nso.gov.vn,"Until mid-2024 reports appeared at the end of the reference month, afterwards 3-6 days after it"
+nowcast_dates.csv,"quarter, h, nowcast_date, ...","Release-consistent nowcast date v(q,h) = min(end of month h, GDP first-release date - 1 day), lagged GDP quarter and last official month available at that date",,,h3_date_moved = True when the h=3 date was moved before the GDP release (22 of 31 test quarters)
+realtime_panel_official.csv,"off_*, off_*_m1..m3, fin_brent, y_lag1, target_*","Design matrix as available at each nowcast date (quarterly averages of released months, unreleased months filled with the last released value); market columns fin_vnindex, fin_usdvnd, fin_vix are added by scripts/02 after the download",,,
