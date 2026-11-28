@@ -3,7 +3,7 @@
 Data and code for the paper *Knowing When to Trust a Foundation Model: A Disagreement-Gated Hybrid of Zero-Shot and
 Indicator-Based Learners for Real-Time GDP Nowcasting* (Trần Thu Trang, Hoàng Xuân Hiển, Ngô Thị Thu Trang, Nguyễn Hà Nam, submitted to ICCS 2027).
 
-DOI: to be added after the first Zenodo release · Data: CC BY 4.0 · Code: MIT
+DOI: [10.5281/zenodo.24617130](https://doi.org/10.5281/zenodo.24617130) (v1.0.0; all versions: [10.5281/zenodo.24617129](https://doi.org/10.5281/zenodo.24617129)) · Data: CC BY 4.0 · Code: MIT
 
 ## What the benchmark is
 A pseudo-real-time dataset and protocol for nowcasting Vietnam's year-on-year real GDP growth. Every nowcast uses only
