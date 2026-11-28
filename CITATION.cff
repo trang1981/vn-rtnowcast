@@ -2,13 +2,21 @@ cff-version: 1.2.0
 message: "If you use this dataset or code, please cite it as below."
 title: "VN-RTNowcast: a release-consistent benchmark for nowcasting Vietnam's GDP"
 version: 1.0.0
-doi: 10.5281/zenodo.XXXXXXX
-date-released: 2027-01-31
+date-released: 2026-11-28
 license: [CC-BY-4.0, MIT]
 repository-code: "https://github.com/trang1981/vn-rtnowcast"
 authors:
-  - family-names: "[Family name]"
-    given-names: "[Given name]"
-    affiliation: "[Institution]"
-    orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: "Trần"
+    given-names: "Thu Trang"
+    affiliation: "Faculty of Information Technology, Dai Nam University, Hanoi, Vietnam"
+    orcid: "https://orcid.org/0009-0001-7045-357X"
+  - family-names: "Hoàng"
+    given-names: "Xuân Hiển"
+    affiliation: "Faculty of Computing and Digital Energy Technology, Electric Power University, Hanoi, Vietnam"
+  - family-names: "Ngô"
+    given-names: "Thị Thu Trang"
+    affiliation: "Posts and Telecommunications Institute of Technology, Hanoi, Vietnam"
+  - family-names: "Nguyễn"
+    given-names: "Hà Nam"
+    affiliation: "International School, Vietnam National University, Hanoi, Vietnam"
 keywords: [nowcasting, GDP, Vietnam, real-time data, time-series foundation models, conformal prediction, benchmark]
