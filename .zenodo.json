@@ -1,0 +1,36 @@
+{
+  "title": "VN-RTNowcast: a release-consistent benchmark for nowcasting Vietnam's GDP",
+  "upload_type": "dataset",
+  "description": "Release-consistent pseudo-real-time dataset, nowcasts and code for nowcasting Vietnam's quarterly GDP growth (2019Q1-2026Q3): NSO monthly report and GDP release calendars, release-consistent nowcast dates, official monthly indicators, a real-time design panel, nowcasts of indicator models, zero-shot time-series foundation models and gated combinations (FAB-Gate, FAB-Gate-C, FAB-Gate-CP), and scripts that reproduce the accompanying paper. Third-party market series are not included; a script downloads them.",
+  "creators": [
+    {
+      "name": "Trần, Thu Trang",
+      "affiliation": "Faculty of Information Technology, Dai Nam University, Hanoi, Vietnam",
+      "orcid": "0009-0001-7045-357X"
+    },
+    {
+      "name": "Hoàng, Xuân Hiển",
+      "affiliation": "Faculty of Computing and Digital Energy Technology, Electric Power University, Hanoi, Vietnam"
+    },
+    {
+      "name": "Ngô, Thị Thu Trang",
+      "affiliation": "Posts and Telecommunications Institute of Technology, Hanoi, Vietnam"
+    },
+    {
+      "name": "Nguyễn, Hà Nam",
+      "affiliation": "International School, Vietnam National University, Hanoi, Vietnam"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "nowcasting",
+    "GDP",
+    "Vietnam",
+    "real-time data",
+    "time-series foundation models",
+    "conformal prediction",
+    "benchmark"
+  ],
+  "version": "1.0.0",
+  "access_right": "open"
+}
