@@ -1,0 +1,10 @@
+# Clean V4.8 replication environment used on 30 Nov 2026, Python 3.12.14.
+# The original V4.6 source lists scikit-learn 1.9.1; the exact V4.8 outputs
+# below were rechecked with the installed 1.8.0 build and are SHA-verified.
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+scikit-learn==1.8.0
+matplotlib==3.10.8
+lxml==6.1.1
+openpyxl==3.1.5

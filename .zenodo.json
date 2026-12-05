@@ -1,7 +1,7 @@
 {
-  "title": "VN-RTNowcast: a release-consistent benchmark for nowcasting Vietnam's GDP",
+  "title": "VN-RTNowcast: release-consistent data, publication-date ledger and code for nowcasting Vietnam's GDP",
   "upload_type": "dataset",
-  "description": "Release-consistent pseudo-real-time dataset, nowcasts and code for nowcasting Vietnam's quarterly GDP growth (2019Q1-2026Q3): NSO monthly report and GDP release calendars, release-consistent nowcast dates, official monthly indicators, a real-time design panel, nowcasts of indicator models, zero-shot time-series foundation models and gated combinations (FAB-Gate, FAB-Gate-C, FAB-Gate-CP), and scripts that reproduce the accompanying paper. Third-party market series are not included; a script downloads them.",
+  "description": "Release-consistent pseudo-real-time dataset, nowcasts and code for nowcasting Vietnam's quarterly GDP growth (2019Q1-2026Q3): NSO monthly report and GDP release calendars, release-consistent nowcast dates, official monthly indicators, a real-time design panel, nowcasts of indicator models, zero-shot time-series foundation models and gated combinations (FAB-Gate, FAB-Gate-C, FAB-Gate-CP), and scripts that reproduce the accompanying paper. Third-party market series are not included; a script downloads them. Version 2.0.0 adds paper_two_tier_audit/: the source-verified NSO publication-date ledger (142 monthly reports), executable as-of audit, injected-leakage experiments in four model families, Tier 1 warning signal, US ALFRED replay and replication code for the paper 'Accuracy Cannot Certify Timing: A Two-Tier Audit for Temporal Leakage in Machine Learning on Official Statistics'. Third-party publisher pages and market series are not included; scripts download them.",
   "creators": [
     {
       "name": "Trần, Thu Trang",
@@ -29,8 +29,12 @@
     "real-time data",
     "time-series foundation models",
     "conformal prediction",
-    "benchmark"
+    "benchmark",
+    "data leakage",
+    "temporal leakage",
+    "publication dates",
+    "data provenance"
   ],
-  "version": "1.0.0",
+  "version": "2.0.0",
   "access_right": "open"
 }

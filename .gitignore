@@ -1,6 +1,14 @@
 # third-party market data are downloaded, not committed
 data/monthly_market.csv
-results/
+/results/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+# paper_two_tier_audit: third-party sources (downloaded by fetch_sources.py) and generated outputs
+paper_two_tier_audit/**/external/nso/reports/*.html
+paper_two_tier_audit/**/external/philly/*.xlsx
+paper_two_tier_audit/**/data/monthly_market.csv
+paper_two_tier_audit/replication_logs/
+paper_two_tier_audit/extras_v5_results/
+paper_two_tier_audit/changed_sources.txt
+paper_two_tier_audit/replication_report.json

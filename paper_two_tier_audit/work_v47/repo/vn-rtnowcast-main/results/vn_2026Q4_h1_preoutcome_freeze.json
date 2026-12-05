@@ -1,0 +1,32 @@
+{
+  "target_quarter": "2026Q4",
+  "target": "GDP year-over-year, first release",
+  "target_value": null,
+  "prediction_date_reconstructed": "2026-10-31",
+  "frozen_utc": "2026-11-28T15:02:20.796702+00:00",
+  "status": "pre-outcome, October date reconstructed in November; not ex-ante October execution",
+  "last_official_reference_month_at_prediction": "2026-09",
+  "last_released_gdp_quarter": "2026Q3",
+  "last_released_gdp_first": 9.95,
+  "model_checkpoint": "google/timesfm-2.5-200m-pytorch",
+  "model_revision": "1d952420fba87f3c6dee4f240de0f1a0fbc790e3",
+  "elasticnet_official": 7.935453463726746,
+  "timesfm_first_history": 9.567480087280273,
+  "equal_50_50": 8.75146677550351,
+  "fab_gate_original": 9.189981259983721,
+  "fab_weight_on_elasticnet": 0.23130678252943984,
+  "fab_alert_weight_gt_half": false,
+  "simple_change_score_pp": 2.0145465362732535,
+  "simple_alert_change_at_least_2pp": true,
+  "file_sha256": {
+    "data/monthly_official_source_first_candidate.csv": "ebf6ece82444292daf5e511a0b17442ddb18acc4ec4ac0ecef2ff984f9efa8c7",
+    "data/gdp_quarterly.csv": "7a60d76a8ccfe3de27126fc90e1efe567caaacfb26f724d8f9c5e49729285e9f",
+    "scripts/19_extract_nso_first_releases.py": "16032cd56f6569d879f3b034d0a7441a8b2a5e37f6d0e75ff483720737429c2a",
+    "scripts/20_rerun_vn_source_first_experts.py": "8e0c591cc268281e9bac52b9108010594c34e769522294f8079430a736c09454",
+    "scripts/21_rerun_timesfm_first_release.py": "a0598c14eacc782204bee38e52560bfdef78dc86eb31774567b368830149d08c",
+    "scripts/23_compare_vn_source_first_fab.py": "50ec82181fae8631297099e99d0e8c2556c55d8b8eba2e7ed2e869fc6e87a6ef",
+    "vnrt/data.py": "fbff38a1593931b2aa9a25c355d6853d629c2d0e0799c081ee8917982201d466",
+    "vnrt/models.py": "eddfc7d4fe9c5e0d748f1d02d9249c6511a27fb0afd69b3a1d17f195f299364c",
+    "vnrt/gates.py": "065bea69b80f0dd6558dcbe266ced746af7084aabcaa61c0cef7f484a130eb6a"
+  }
+}

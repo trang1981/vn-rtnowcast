@@ -1,0 +1,86 @@
+{
+  "retrieved_utc": "2026-11-30T09:30:05.018162+00:00",
+  "series": {
+    "INDPRO": {
+      "series": "INDPRO",
+      "form_url": "https://alfred.stlouisfed.org/series/downloaddata?seid=INDPRO",
+      "form_sha256": "43dfe743db8fc2bd286e306320f1be85fa49ab166ecdceda872c7087915538d1",
+      "first_selected_vintage": "2009-01-16",
+      "last_selected_vintage": "2025-02-14",
+      "selected_vintage_count": 208,
+      "zip_sha256": {
+        "periods": "17e7b726acc7bb66d66128a990de9cd008b4f80531545f555e4bcef9f1a7d79e",
+        "first": "a5494ad347ed323b60ba920f39b71880c748be58198357beb0742286ebbe33b6"
+      },
+      "periods_csv_sha256": "e57e8dc34e153a9c4c969eba7653c2f04eee151d3cf3a98f8fe46fb2c5a1d0bb",
+      "first_csv_sha256": "c700d8b3ab542ce75754186927db0ce087c2cc9bd5404305f82566e245fb0281"
+    },
+    "CPIAUCSL": {
+      "series": "CPIAUCSL",
+      "form_url": "https://alfred.stlouisfed.org/series/downloaddata?seid=CPIAUCSL",
+      "form_sha256": "09926195e6f2059afdd708b4673b37690393d9bf060fcb2ef972bc69ce47025b",
+      "first_selected_vintage": "2009-01-16",
+      "last_selected_vintage": "2025-02-12",
+      "selected_vintage_count": 208,
+      "zip_sha256": {
+        "periods": "0d5e1d210cb5f45641dccf74896310aac4d3baa60676293b08f7fe1d893586d1",
+        "first": "e1a14c4b899b47f0a0a060fab165242358d89dedf6f5212ef5d275e53cad86e6"
+      },
+      "periods_csv_sha256": "3150ea74f3a05f80e4a89efbb8837419ddad457fcef7060a4a5c4fe787444d57",
+      "first_csv_sha256": "62f93df57cd3c146463fd26d599ff103ee96e275de178bc344c9a805b0550162"
+    },
+    "GDPC1": {
+      "series": "GDPC1",
+      "form_url": "https://alfred.stlouisfed.org/series/downloaddata?seid=GDPC1",
+      "form_sha256": "0bb80525f3b52f32052a316112e749270fe14123051b258f9a3d00f7b65f548d",
+      "first_selected_vintage": "2008-01-30",
+      "last_selected_vintage": "2025-02-27",
+      "selected_vintage_count": 205,
+      "zip_sha256": {
+        "periods": "ceb593c065dac13256d5279826ee41d2e2ac26d8dd28d7021fc86ef1ef67e8f7",
+        "first": "3c50df1fc5c1e4d3cb82fa310ca01deda584137b852a8c95be88cf5c41565a00"
+      },
+      "periods_csv_sha256": "0ab63c690c5b40c0f5450c4124630160af8a23442ee43c45c3b8babcc3eb3c4f",
+      "first_csv_sha256": "df6b125b3dd5b41254338ae1155ed3df315b2b77f1c3228b7c35de35f8edc963"
+    }
+  },
+  "g17": {
+    "url": "https://www.federalreserve.gov/releases/G17/release_dates.htm",
+    "sha256": "4ca8313f1b3f090a9dc8ece1bd50cb26f3a633958eb4aa4db9170adb110e31c2"
+  },
+  "bls_years": {
+    "2018": {
+      "url": "https://www.bls.gov/schedule/2018/home.htm",
+      "sha256": "81c313d8a323c1ade1de36861a5bfe8cea60069528507741af17982e024ab743"
+    },
+    "2019": {
+      "url": "https://www.bls.gov/schedule/2019/home.htm",
+      "sha256": "777f0a2efc69bc9b054b6059379e47519bd603c904f029e5449f1f158d7b4fa0"
+    },
+    "2020": {
+      "url": "https://www.bls.gov/schedule/2020/home.htm",
+      "sha256": "4f4b2382b807fb0f09d40f3b43f43061183d6d21397d4640aa51bbe8caaa3f00"
+    },
+    "2021": {
+      "url": "https://www.bls.gov/schedule/2021/home.htm",
+      "sha256": "bc5a792dde213459fe87ca79328a2eedc2a10f1f31906677ffe62df90098c29e"
+    },
+    "2022": {
+      "url": "https://www.bls.gov/schedule/2022/home.htm",
+      "sha256": "b925782c7504acec4735038ea7d07e7ed2b29294f0519d9c567b3d7dd91d02eb"
+    },
+    "2023": {
+      "url": "https://www.bls.gov/schedule/2023/home.htm",
+      "sha256": "2d270d7a69254aa6884a48f3fc92d5da5c4ead0bc34899f50657194790c648aa"
+    },
+    "2024": {
+      "url": "https://www.bls.gov/schedule/2024/home.htm",
+      "sha256": "12cc7630f721914af33fff1650f2d98bd4b2d8b0b4651c6068a20d99602ce869"
+    }
+  },
+  "date_crosscheck": {
+    "n": 144,
+    "matching": 144,
+    "mismatches": 0
+  }
+}

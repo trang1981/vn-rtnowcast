@@ -1,0 +1,188 @@
+{
+  "P1": {
+    "rmse": {
+      "ar1_ols": 3.3711721411271887,
+      "random_walk": 3.8101054087526838,
+      "elastic_net": 2.8838294293852247,
+      "timesfm_2_5_replay": 2.821821528574404,
+      "equal_mean_replay": 2.5833761929429095
+    },
+    "mean_improvement_vs_ar1_percent": 23.36860638391699,
+    "mean_vs_ar1_rmse_ratio_ci90_descriptive": [
+      0.6954627399996622,
+      0.9245366301047244
+    ],
+    "n_two_step_forecasts": 0
+  },
+  "P2": {
+    "Vietnam": {
+      "n_events": 62,
+      "n_changed": 56,
+      "lower": 39,
+      "higher": 17,
+      "unchanged": 6,
+      "event_two_sided_p_naive": 0.004561532746408219,
+      "n_quarters": 31,
+      "quarter_lower": 21,
+      "quarter_higher": 7,
+      "quarter_tie": 3,
+      "quarter_two_sided_p_descriptive": 0.012540951371192932,
+      "excluding_2020_2021": {
+        "n_events": 46,
+        "n_changed": 44,
+        "lower": 30,
+        "higher": 14,
+        "unchanged": 2,
+        "event_two_sided_p_naive": 0.022628841205914796,
+        "n_quarters": 23,
+        "quarter_lower": 16,
+        "quarter_higher": 6,
+        "quarter_tie": 1,
+        "quarter_two_sided_p_descriptive": 0.052478790283203125
+      }
+    },
+    "United_States": {
+      "n_events": 144,
+      "n_changed": 95,
+      "lower": 57,
+      "higher": 38,
+      "unchanged": 49,
+      "event_two_sided_p_naive": 0.064212806627131,
+      "n_quarters": 24,
+      "quarter_lower": 15,
+      "quarter_higher": 7,
+      "quarter_tie": 2,
+      "quarter_two_sided_p_descriptive": 0.13380050659179688,
+      "excluding_2020_2021": {
+        "n_events": 96,
+        "n_changed": 56,
+        "lower": 26,
+        "higher": 30,
+        "unchanged": 40,
+        "event_two_sided_p_naive": 0.6888797607233395,
+        "n_quarters": 16,
+        "quarter_lower": 8,
+        "quarter_higher": 6,
+        "quarter_tie": 2,
+        "quarter_two_sided_p_descriptive": 0.79052734375
+      }
+    }
+  },
+  "P3": {
+    "first_vintage_reference_end": {
+      "n_forecasts_with_changed_prediction": 26,
+      "share_changed": 0.27956989247311825,
+      "median_absolute_delta_pp_among_changed": 0.13989015380341607,
+      "max_absolute_delta_pp": 1.2849051766231847,
+      "max_absolute_delta_quarter": "2025Q1",
+      "max_absolute_delta_h": 2,
+      "changed_more_than_half_pp": 6,
+      "sign_flip_across_zero": 0,
+      "rho": 0.18234473513125923,
+      "kappa": 0.6665621101076971,
+      "pi_rho_squared": 0.009295587776153937,
+      "minus_two_pi_mean_ed_over_MSE": -0.013530988498796791,
+      "relative_MSE_change": -0.004235400722643057,
+      "cauchy_bound": 0.07725572491204968
+    },
+    "frozen_fixed_lag": {
+      "n_forecasts_with_changed_prediction": 34,
+      "share_changed": 0.3655913978494624,
+      "median_absolute_delta_pp_among_changed": 0.14509003886502025,
+      "max_absolute_delta_pp": 1.2849051766231847,
+      "max_absolute_delta_quarter": "2025Q1",
+      "max_absolute_delta_h": 2,
+      "changed_more_than_half_pp": 7,
+      "sign_flip_across_zero": 0,
+      "rho": 0.16926106378695288,
+      "kappa": 0.7470780992050031,
+      "pi_rho_squared": 0.010473940454687008,
+      "minus_two_pi_mean_ed_over_MSE": -0.009272834153777255,
+      "relative_MSE_change": 0.0012011063009096379,
+      "cauchy_bound": 0.10293290710661605
+    }
+  },
+  "P4": {
+    "baseline_rmse": 2.8838294293852247,
+    "rows": [
+      {
+        "contrast": "first_vintage_reference_end",
+        "label": "First value dated at month end",
+        "rmse": 2.8777158625404047,
+        "ratio_vs_valid_elastic_net": 0.9978800525500833,
+        "ci90_low": 0.9860903941490001,
+        "ci90_high": 1.0036108668099148,
+        "different_model_or_fit": false
+      },
+      {
+        "contrast": "frozen_fixed_lag",
+        "label": "Presample fixed lag",
+        "rmse": 2.8855608024996444,
+        "ratio_vs_valid_elastic_net": 1.0006003729266293,
+        "ci90_low": 0.9877092382262512,
+        "ci90_high": 1.0070100627671847,
+        "different_model_or_fit": false
+      },
+      {
+        "contrast": "exclude_sparse_series",
+        "label": "CPI + retail, refit",
+        "rmse": 2.816364325397429,
+        "ratio_vs_valid_elastic_net": 0.9766057231747657,
+        "ci90_low": 0.9426716818772849,
+        "ci90_high": 1.070892724017469,
+        "different_model_or_fit": true
+      },
+      {
+        "contrast": "trailing_three_observed_median",
+        "label": "Trailing median, refit",
+        "rmse": 2.763453736273396,
+        "ratio_vs_valid_elastic_net": 0.9582583866142561,
+        "ci90_low": 0.9412727680454325,
+        "ci90_high": 0.9841933340329536,
+        "different_model_or_fit": true
+      },
+      {
+        "contrast": "timesfm_2_5_replay",
+        "label": "TimesFM 2.5 replay",
+        "rmse": 2.821821528574404,
+        "ratio_vs_valid_elastic_net": 0.9784980692065275,
+        "ci90_low": 0.6488178806028823,
+        "ci90_high": 1.3020196610266621,
+        "different_model_or_fit": true
+      },
+      {
+        "contrast": "equal_mean_replay",
+        "label": "Equal mean (EN + TimesFM)",
+        "rmse": 2.5833761929429095,
+        "ratio_vs_valid_elastic_net": 0.8958144911828694,
+        "ci90_low": 0.7349185419249893,
+        "ci90_high": 1.0611570808742619,
+        "different_model_or_fit": true
+      }
+    ]
+  },
+  "P5": {
+    "ledger_cells": 710,
+    "report_urls": 142,
+    "archive_index_rows": 144,
+    "status_counts": {
+      "auto_explicit": 535,
+      "not_extracted": 169,
+      "manually_verified": 5,
+      "ambiguous": 1
+    },
+    "candidate_value_mismatch_gt_0_05": 0,
+    "candidate_missingness_mismatch": 1,
+    "candidate_release_date_mismatch": 0,
+    "candidate_report_url_mismatch": 0,
+    "panel_value_mismatch_gt_0_05": 0,
+    "panel_missingness_mismatch": 0,
+    "panel_release_date_mismatch": 0,
+    "exception_cells": 250,
+    "exception_unresolved": 170,
+    "exception_model_difference": 54,
+    "exception_jump": 28,
+    "independent_source_verification_completed": false,
+    "reason": "The supplied archive does not include the original 142 HTML/PDF report bodies; candidate, panel and ledger derive from the same extraction."
+  }
+}

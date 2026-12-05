@@ -1,0 +1,90 @@
+{
+  "protocol": "Timing-blind ablation plus ALFRED day-stamped validation v2",
+  "Vietnam": {
+    "forecasts": 93,
+    "test_late_input_slots": 234,
+    "test_forecasts_with_any_late_source": 26,
+    "training_late_slots_unique": 206,
+    "rmse_aware": 2.8838294293852247,
+    "rmse_blind_fixed_model": 2.8777158625404047,
+    "rmse_blind_refit": 2.8766549099267027,
+    "blind_fixed_vs_aware_bootstrap": {
+      "ratio": 0.9978800525500833,
+      "ci90_low": 0.987131775788528,
+      "ci90_high": 1.0035100000091486,
+      "bootstrap_pr_ratio_below_one": 0.7116
+    },
+    "blind_refit_vs_aware_bootstrap": {
+      "ratio": 0.9975121554050957,
+      "ci90_low": 0.985872724281216,
+      "ci90_high": 1.003017067483427,
+      "bootstrap_pr_ratio_below_one": 0.7388
+    },
+    "blind_fixed_better": 16,
+    "blind_fixed_worse": 10,
+    "by_era": {
+      "2019Q1-2024Q2": {
+        "n": 66,
+        "aware_rmse": 3.1976399431345763,
+        "blind_fixed_rmse": 3.1976399431345763,
+        "blind_refit_rmse": 3.1976399431345763
+      },
+      "2024Q3-2026Q3": {
+        "n": 27,
+        "aware_rmse": 1.9108698130253625,
+        "blind_fixed_rmse": 1.8788554323359061,
+        "blind_refit_rmse": 1.8732509194361155
+      }
+    }
+  },
+  "United_States": {
+    "forecast_count": 24,
+    "daily_candidate_publications": 144,
+    "daily_distinct_event_days": 144,
+    "daily_events_analyzed": 144,
+    "excluded_same_day_gdp": 0,
+    "daily_events_changing_forecast": 95,
+    "daily_events_lower_se": 57,
+    "daily_events_higher_se": 38,
+    "max_abs_component_residual": 0.0,
+    "max_abs_first_gdp_difference_from_philadelphia": 0.001780201429955497,
+    "timing_blind_observations_inserted": 48,
+    "rmse_aware": 10.623161878489038,
+    "rmse_blind_fixed_model": 10.640330571792708,
+    "rmse_blind_refit": 9.916474794753437,
+    "blind_fixed_vs_aware_bootstrap": {
+      "ratio": 1.001616156611379,
+      "ci90_low": 0.9994562790883911,
+      "ci90_high": 1.0529386533180902,
+      "bootstrap_pr_ratio_below_one": 0.1736
+    },
+    "blind_refit_vs_aware_bootstrap": {
+      "ratio": 0.933476765974302,
+      "ci90_low": 0.9019695575144434,
+      "ci90_high": 1.235569405915936,
+      "bootstrap_pr_ratio_below_one": 0.758
+    },
+    "exclude_2020_2021": {
+      "release_aware": 2.0745995104866704,
+      "blind_fixed_model": 2.202298782042049,
+      "blind_refit": 2.49346078995212
+    },
+    "blind_fixed_better": 8,
+    "blind_fixed_worse": 10
+  },
+  "official_day_crosscheck": {
+    "n": 144,
+    "matching": 144,
+    "mismatches": 0
+  },
+  "source_hashes": {
+    "INDPRO_periods.csv": "e57e8dc34e153a9c4c969eba7653c2f04eee151d3cf3a98f8fe46fb2c5a1d0bb",
+    "INDPRO_first.csv": "c700d8b3ab542ce75754186927db0ce087c2cc9bd5404305f82566e245fb0281",
+    "CPIAUCSL_periods.csv": "3150ea74f3a05f80e4a89efbb8837419ddad457fcef7060a4a5c4fe787444d57",
+    "CPIAUCSL_first.csv": "62f93df57cd3c146463fd26d599ff103ee96e275de178bc344c9a805b0550162",
+    "GDPC1_periods.csv": "0ab63c690c5b40c0f5450c4124630160af8a23442ee43c45c3b8babcc3eb3c4f",
+    "GDPC1_first.csv": "df6b125b3dd5b41254338ae1155ed3df315b2b77f1c3228b7c35de35f8edc963"
+  },
+  "script_hash": "786863a717ad589bcec6e6cb2416ad07810cd6f1f2627773079dc9dc3889da7d",
+  "sklearn_version": "1.9.1"
+}

@@ -1,0 +1,11 @@
+information_set,rule,n_quarters,n_shocks,alerts,hits,false_alerts,recall,precision,false_alert_rate,roc_auc,average_precision
+official,FAB-Gate disagreement,27,10,9.0,6.0,3.0,0.6,0.6666666666666666,0.17647058823529413,,
+official,ElasticNet change >=2 pp,27,10,14.0,8.0,6.0,0.8,0.5714285714285714,0.35294117647058826,,
+official,simple top-K matched budget (diagnostic),27,10,9.0,8.0,1.0,0.8,0.8888888888888888,0.058823529411764705,,
+official,FAB-Gate disagreement ranking,27,10,,,,,,,0.7294117647058824,0.7789452495974234
+official,ElasticNet change ranking,27,10,,,,,,,0.8294117647058824,0.8479331341173446
+off+market_proxy,FAB-Gate disagreement,27,10,9.0,7.0,2.0,0.7,0.7777777777777778,0.11764705882352941,,
+off+market_proxy,ElasticNet change >=2 pp,27,10,16.0,8.0,8.0,0.8,0.5,0.47058823529411764,,
+off+market_proxy,simple top-K matched budget (diagnostic),27,10,9.0,6.0,3.0,0.6,0.6666666666666666,0.17647058823529413,,
+off+market_proxy,FAB-Gate disagreement ranking,27,10,,,,,,,0.8176470588235294,0.8151231176231176
+off+market_proxy,ElasticNet change ranking,27,10,,,,,,,0.8176470588235294,0.8280693815987933

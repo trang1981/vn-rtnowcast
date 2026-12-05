@@ -1,0 +1,101 @@
+{
+  "clear_source_recoveries": 18,
+  "remaining_missing": 152,
+  "fixed_lag_days": -2,
+  "P2_Vietnam": {
+    "n_events": 62,
+    "changed": 62,
+    "lower": 40,
+    "higher": 22,
+    "event_p_naive": 0.030015864349067285,
+    "quarters": 31,
+    "quarter_lower": 20,
+    "quarter_higher": 11,
+    "quarter_ties": 0,
+    "quarter_p_descriptive": 0.14961278438568115
+  },
+  "P3_shortcuts": {
+    "first_vintage_reference_end": {
+      "late_slots": 241,
+      "forecasts_with_late_slots": 26,
+      "changed_forecasts": 26,
+      "median_abs_change_pp": 0.15529682628655728,
+      "max_abs_change_pp": 1.3297250071020592,
+      "rmse": 2.7575580657852257,
+      "ratio_ci90_descriptive": [
+        0.9853631750077047,
+        1.004822594316225
+      ],
+      "relative_mse_change": -0.003454271904074102,
+      "pi_rho_squared": 0.009705223971155308,
+      "cross_term": -0.013159495875229214,
+      "pi": 0.27956989247311825,
+      "rho": 0.18631918738855763,
+      "kappa": 0.6975091811973174
+    },
+    "frozen_fixed_lag": {
+      "late_slots": 273,
+      "forecasts_with_late_slots": 35,
+      "changed_forecasts": 35,
+      "median_abs_change_pp": 0.17294260480159185,
+      "max_abs_change_pp": 1.3297250071020592,
+      "rmse": 2.7730374634694543,
+      "ratio_ci90_descriptive": [
+        0.9910892521110258,
+        1.0145584992748276
+      ],
+      "relative_mse_change": 0.007765237210060505,
+      "pi_rho_squared": 0.011632754622761253,
+      "cross_term": -0.0038675174127005595,
+      "pi": 0.3763440860215054,
+      "rho": 0.1758120896149227,
+      "kappa": 0.7861638691592362
+    }
+  },
+  "P4_baseline_rmse": 2.762333117773573,
+  "P4_contrasts": [
+    {
+      "contrast": "first_vintage_reference_end",
+      "rmse": 2.7575580657852257,
+      "ratio": 0.9982713699670676,
+      "ci90_low": 0.9853631750077047,
+      "ci90_high": 1.004822594316225
+    },
+    {
+      "contrast": "frozen_fixed_lag",
+      "rmse": 2.7730374634694543,
+      "ratio": 1.0038751103648602,
+      "ci90_low": 0.9910892521110258,
+      "ci90_high": 1.0145584992748276
+    },
+    {
+      "contrast": "exclude_sparse_series",
+      "rmse": 2.816364325397429,
+      "ratio": 1.0195599898057932,
+      "ci90_low": 0.9266931244063805,
+      "ci90_high": 1.2994718267436822
+    },
+    {
+      "contrast": "trailing_three_observed_median",
+      "rmse": 2.7284913708257736,
+      "ratio": 0.9877488537750742,
+      "ci90_low": 0.9606480403453143,
+      "ci90_high": 1.0539348844247154
+    },
+    {
+      "contrast": "timesfm_2_5_replay",
+      "rmse": 2.821821528574404,
+      "ratio": 1.0215355673137563,
+      "ci90_low": 0.6865235563799471,
+      "ci90_high": 1.443533733673741
+    },
+    {
+      "contrast": "equal_mean_replay",
+      "rmse": 2.4735588636408123,
+      "ratio": 0.8954600181003834,
+      "ci90_low": 0.7192929732624843,
+      "ci90_high": 1.1126668441740055
+    }
+  ],
+  "note": "Provisional source-text adjudication; full rerun on author-validated ledger still required."
+}

@@ -3,7 +3,16 @@
 Data and code for the paper *Knowing When to Trust a Foundation Model: A Disagreement-Gated Hybrid of Zero-Shot and
 Indicator-Based Learners for Real-Time GDP Nowcasting* (Trần Thu Trang, Hoàng Xuân Hiển, Ngô Thị Thu Trang, Nguyễn Hà Nam, submitted to ICCS 2027).
 
-DOI: [10.5281/zenodo.24617130](https://doi.org/10.5281/zenodo.24617130) (v1.0.0; all versions: [10.5281/zenodo.24617129](https://doi.org/10.5281/zenodo.24617129)) · Data: CC BY 4.0 · Code: MIT
+DOI: [10.5281/zenodo.24617130](https://doi.org/10.5281/zenodo.24617130) (v1.0.0; all versions, including v2.0.0: [10.5281/zenodo.24617129](https://doi.org/10.5281/zenodo.24617129)) · Data: CC BY 4.0 · Code: MIT
+
+## New in v2.0.0: two-tier timing audit
+The folder [`paper_two_tier_audit/`](paper_two_tier_audit/) contains the code, the source-verified NSO publication-date
+ledger (142 monthly reports) and the experiments of the paper *Accuracy Cannot Certify Timing: A Two-Tier Audit for
+Temporal Leakage in Machine Learning on Official Statistics* (same authors, submitted to ICCS 2027). See
+[`paper_two_tier_audit/README.md`](paper_two_tier_audit/README.md) to run it, and
+[`paper_two_tier_audit/colab_replication.ipynb`](paper_two_tier_audit/colab_replication.ipynb) for Google Colab.
+NSO report pages, Philadelphia Fed workbooks and market series are not redistributed; `fetch_sources.py` downloads them.
+Everything below describes the v1.0.0 benchmark, which is unchanged.
 
 ## What the benchmark is
 A pseudo-real-time dataset and protocol for nowcasting Vietnam's year-on-year real GDP growth. Every nowcast uses only

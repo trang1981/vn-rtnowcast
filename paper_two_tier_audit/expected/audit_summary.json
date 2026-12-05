@@ -1,0 +1,120 @@
+{
+  "protocol": "Release-date information-set audit, version 1",
+  "late_source_injection_rejected": true,
+  "Vietnam": {
+    "forecast_count": 93,
+    "quarter_count": 31,
+    "trace_cells": 1395,
+    "unique_training_rows_audited": 138,
+    "training_trace_cells": 2070,
+    "used_late_values": 0,
+    "withheld_candidate_cells": 530,
+    "report_events_total": 93,
+    "eligible_report_events": 62,
+    "excluded_same_day_or_after_gdp": 31,
+    "events_with_any_observed_series": 62,
+    "events_changing_forecast": 56,
+    "events_reducing_squared_error": 39,
+    "events_increasing_squared_error": 17,
+    "equal_mean_events_reducing_squared_error": 39,
+    "equal_mean_events_increasing_squared_error": 17,
+    "max_abs_replay_error": 1.7763568394002505e-15,
+    "max_abs_series_decomposition_error": 3.552713678800501e-15,
+    "rmse_replayed_93": 2.8838294293852247,
+    "mean_event_delta_se": -3.5507601573142855,
+    "mean_abs_event_delta_forecast": 0.7540318224155776,
+    "series": [
+      {
+        "series": "cpi_yoy_first",
+        "nonzero_effects": 36,
+        "mean_abs_effect": 0.03976324715487092,
+        "sum_abs_effect": 2.465321323601997
+      },
+      {
+        "series": "exports_yoy_first",
+        "nonzero_effects": 28,
+        "mean_abs_effect": 0.05339127203430248,
+        "sum_abs_effect": 3.310258866126754
+      },
+      {
+        "series": "iip_yoy_first",
+        "nonzero_effects": 52,
+        "mean_abs_effect": 0.2524487708716886,
+        "sum_abs_effect": 15.651823794044692
+      },
+      {
+        "series": "imports_yoy_first",
+        "nonzero_effects": 21,
+        "mean_abs_effect": 0.02493593597243365,
+        "sum_abs_effect": 1.5460280302908864
+      },
+      {
+        "series": "retail_yoy_first",
+        "nonzero_effects": 50,
+        "mean_abs_effect": 0.5327813709650507,
+        "sum_abs_effect": 33.032444999833146
+      }
+    ]
+  },
+  "United_States": {
+    "forecast_count": 24,
+    "quarter_count": 24,
+    "monthly_vintage_events": 24,
+    "time_precision": "month-end upper bound, not actual release day",
+    "historical_rows_audited": 180,
+    "used_late_values": 0,
+    "events_changing_forecast": 17,
+    "events_reducing_squared_error": 9,
+    "events_increasing_squared_error": 8,
+    "equal_mean_events_reducing_squared_error": 9,
+    "equal_mean_events_increasing_squared_error": 8,
+    "max_abs_replay_error": 8.881784197001252e-16,
+    "max_abs_series_decomposition_error": 8.881784197001252e-16,
+    "rmse_replayed_24": 9.80024602918104,
+    "mean_event_delta_se": -3.3339819116877525,
+    "mean_abs_event_delta_forecast": 0.2956655253718112,
+    "series": [
+      {
+        "feature": "off_cpi",
+        "nonzero_effects": 13,
+        "sum_abs_effect": 0.7669120777205833,
+        "sum_abs_new": 0.7669120777205833,
+        "sum_abs_revisions": 0.0
+      },
+      {
+        "feature": "off_ip",
+        "nonzero_effects": 17,
+        "sum_abs_effect": 6.551275693785062,
+        "sum_abs_new": 6.551275693785062,
+        "sum_abs_revisions": 0.0
+      }
+    ]
+  },
+  "timesfm_checkpoint_revision": "1d952420fba87f3c6dee4f240de0f1a0fbc790e3",
+  "timesfm_rerun_in_this_command": false,
+  "inputs_sha256": {
+    "data/monthly_official.csv": "39f5dbc57a5166d60c8a886259c81e3dd1b25ac77f390e16bd3e36743e442f3c",
+    "data/monthly_official_source_first_candidate.csv": "ebf6ece82444292daf5e511a0b17442ddb18acc4ec4ac0ecef2ff984f9efa8c7",
+    "data/gdp_quarterly.csv": "7a60d76a8ccfe3de27126fc90e1efe567caaacfb26f724d8f9c5e49729285e9f",
+    "results/vn_source_first_710_cell_ledger.csv": "5b8f6bc1298870f42aa60abd38727c84a4a3fb04f656fbc9c7fa6ae795a467f6",
+    "results/vn_source_first_fab_93_by_info.csv": "a1d80534bf26a95a59f1c8a9ec7298f2065d5f67e8a31d557ee7c1b8286c14a1",
+    "results/us_vintage_original_fab_timesfm_detail.csv": "d8b288596d16042ca5e3f78e42966b9ab01718e1a0e7252388e8466625b22e71",
+    "results/vn_timesfm_gdp_first_reestimated.csv": "fac33dce178ae7ef3f0e548fffc0ada6e2f24946b44db905480962bf3b8664fa",
+    "external/philly/iptMvMd.xlsx": "8bb59c9c1632fe78f2c6910abe38295adba288ae6f7e0f074189c3da8996eaa4",
+    "external/philly/pcpiMvMd.xlsx": "fb53489950fd362a4f23174d3ccd338c29552cf31f978608ed81997656032f79",
+    "external/philly/routputMvQd.xlsx": "0e56c98420f66bb9b317665fe64d7fcbacf93dc2fa770c9e17ab491f57a1757f",
+    "external/philly/routput_first_second_third.xlsx": "0e93ba6e1d72960bfbe58392f457e6612a06546069527b60838ee31639cf4c92",
+    "vnrt/data.py": "fbff38a1593931b2aa9a25c355d6853d629c2d0e0799c081ee8917982201d466",
+    "vnrt/models.py": "eddfc7d4fe9c5e0d748f1d02d9249c6511a27fb0afd69b3a1d17f195f299364c",
+    "vnrt/gates.py": "065bea69b80f0dd6558dcbe266ced746af7084aabcaa61c0cef7f484a130eb6a",
+    "scripts/21_rerun_timesfm_first_release.py": "a0598c14eacc782204bee38e52560bfdef78dc86eb31774567b368830149d08c",
+    "scripts/24_us_independent_timesfm_fab.py": "366c3e48943daeada122c7fb7f53b3d64ad21f295b091361718600489055b06c"
+  },
+  "pipeline_sha256": "9b4ffe4112a295a480773223a1e929aaad49b4a2a2012a11636057ba9cdbceb3",
+  "environment": {
+    "python": "3.12.14",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "scikit_learn": "1.9.1"
+  }
+}

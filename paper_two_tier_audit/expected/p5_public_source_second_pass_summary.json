@@ -1,0 +1,16 @@
+{
+  "public_pages_retrieved": 142,
+  "public_pages_in_ledger": 142,
+  "archived_evidence_hash_rows": 539,
+  "archived_evidence_hash_present": 539,
+  "publisher_dates_present": 142,
+  "publisher_dates_disagree_with_ledger": 0,
+  "ledger_nonmissing": 540,
+  "second_unique": 464,
+  "second_unique_agree": 464,
+  "second_candidates_include_ledger": 500,
+  "missing_ledger_cells": 170,
+  "missing_with_unique_second_candidate": 20,
+  "disagreement_or_second_extraction_unavailable": 76,
+  "note": "Automated independent-rule candidates, not adjudicated manual verification or historical page snapshots."
+}

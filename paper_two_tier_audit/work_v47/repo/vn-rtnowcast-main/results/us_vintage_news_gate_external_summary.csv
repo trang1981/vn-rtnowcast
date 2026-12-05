@@ -1,0 +1,6 @@
+country,experiment,sample,n,model,rmse,ratio_vs_equal,ci90_low,ci90_high,bootstrap_pr_ratio_ge_1,news_triggers,weights_changed
+US,news-rule transfer; AR proxy for TimesFM,2019Q1-2024Q4,24,a,9.80024602918104,0.6265480187560117,0.4935522290899152,1.0593401760234435,0.1232,7,7
+US,news-rule transfer; AR proxy for TimesFM,2019Q1-2024Q4,24,a_expected,10.078794214040524,0.644356124066035,0.5052812219162095,1.20893285565747,0.222,7,7
+US,news-rule transfer; AR proxy for TimesFM,2019Q1-2024Q4,24,b_ar,22.429104406943477,1.4339345039704583,0.9824188391887697,1.5341478146941996,0.9344,7,7
+US,news-rule transfer; AR proxy for TimesFM,2019Q1-2024Q4,24,equal_mean,15.641651933780064,1.0,1.0,1.0,1.0,7,7
+US,news-rule transfer; AR proxy for TimesFM,2019Q1-2024Q4,24,pred_news_gate,15.64108236655344,0.9999635865042238,0.9925171335002941,1.0135280793354318,0.4828,7,7
