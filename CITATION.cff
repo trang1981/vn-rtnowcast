@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this dataset or code, please cite it as below."
 title: "VN-RTNowcast: release-consistent data, publication-date ledger and code for nowcasting Vietnam's GDP"
 version: 2.0.0
-doi: 10.5281/zenodo.24617129
+doi: 10.5281/zenodo.24858819
 date-released: 2026-12-05
 license: [CC-BY-4.0, MIT]
 repository-code: "https://github.com/trang1981/vn-rtnowcast"
