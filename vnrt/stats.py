@@ -1,4 +1,4 @@
-"""Accuracy measures and tests used in the paper."""
+"""Accuracy measures and tests used in the benchmark."""
 import numpy as np
 from scipy import stats
 

@@ -774,99 +774,99 @@ quarter,h,model,info,y,pred
 2026Q1,1,Static NNLS,combination,7.83,6.947475655941803
 2026Q2,1,Static NNLS,combination,8.39,7.234041503198306
 2026Q3,1,Static NNLS,combination,9.95,8.01583347654251
-2019Q1,1,FAB-Gate,combination,6.79,7.031070544262598
-2019Q2,1,FAB-Gate,combination,6.71,7.199467712012735
-2019Q3,1,FAB-Gate,combination,7.31,7.416408490168262
-2019Q4,1,FAB-Gate,combination,6.97,7.4261476329548834
-2020Q1,1,FAB-Gate,combination,3.82,6.737126825842969
-2020Q2,1,FAB-Gate,combination,0.36,-5.895371081228657
-2020Q3,1,FAB-Gate,combination,2.62,3.166429219458631
-2020Q4,1,FAB-Gate,combination,4.48,4.798077776900249
-2021Q1,1,FAB-Gate,combination,4.48,7.296186164992696
-2021Q2,1,FAB-Gate,combination,6.61,8.423432733305969
-2021Q3,1,FAB-Gate,combination,-6.17,3.685673931308642
-2021Q4,1,FAB-Gate,combination,5.22,-3.574693755024005
-2022Q1,1,FAB-Gate,combination,5.03,5.012796199425708
-2022Q2,1,FAB-Gate,combination,7.72,5.796970196978074
-2022Q3,1,FAB-Gate,combination,13.67,11.729147472218015
-2022Q4,1,FAB-Gate,combination,5.92,6.1005500097854295
-2023Q1,1,FAB-Gate,combination,3.32,6.216260588085047
-2023Q2,1,FAB-Gate,combination,4.14,4.768838988345802
-2023Q3,1,FAB-Gate,combination,5.33,4.7508080856478685
-2023Q4,1,FAB-Gate,combination,6.72,5.482753822287986
-2024Q1,1,FAB-Gate,combination,5.66,5.726715672331594
-2024Q2,1,FAB-Gate,combination,6.93,6.098760247408914
-2024Q3,1,FAB-Gate,combination,7.4,6.830815306459771
-2024Q4,1,FAB-Gate,combination,7.55,7.0529248944757255
-2025Q1,1,FAB-Gate,combination,6.93,6.784373989083755
-2025Q2,1,FAB-Gate,combination,7.96,6.60599164148301
-2025Q3,1,FAB-Gate,combination,8.23,7.007872013415522
-2025Q4,1,FAB-Gate,combination,8.46,7.97158528560733
-2026Q1,1,FAB-Gate,combination,7.83,7.287020066124252
-2026Q2,1,FAB-Gate,combination,8.39,6.858120016111008
-2026Q3,1,FAB-Gate,combination,9.95,8.165916977738016
-2019Q1,1,FAB-Gate (group version),combination,6.79,7.003570593366955
-2019Q2,1,FAB-Gate (group version),combination,6.71,7.117163207813008
-2019Q3,1,FAB-Gate (group version),combination,7.31,7.197994088643396
-2019Q4,1,FAB-Gate (group version),combination,6.97,7.343183961092615
-2020Q1,1,FAB-Gate (group version),combination,3.82,6.442885106901281
-2020Q2,1,FAB-Gate (group version),combination,0.36,-0.1699244214245494
-2020Q3,1,FAB-Gate (group version),combination,2.62,3.813787829832811
-2020Q4,1,FAB-Gate (group version),combination,4.48,4.480638525798863
-2021Q1,1,FAB-Gate (group version),combination,4.48,5.586659688798058
-2021Q2,1,FAB-Gate (group version),combination,6.61,6.922508943715213
-2021Q3,1,FAB-Gate (group version),combination,-6.17,4.27712925152921
-2021Q4,1,FAB-Gate (group version),combination,5.22,-2.894949166930178
-2022Q1,1,FAB-Gate (group version),combination,5.03,2.7564798915149376
-2022Q2,1,FAB-Gate (group version),combination,7.72,6.212322858688292
-2022Q3,1,FAB-Gate (group version),combination,13.67,8.698968220123097
-2022Q4,1,FAB-Gate (group version),combination,5.92,9.143914709130163
-2023Q1,1,FAB-Gate (group version),combination,3.32,5.738768503034905
-2023Q2,1,FAB-Gate (group version),combination,4.14,4.464117393427177
-2023Q3,1,FAB-Gate (group version),combination,5.33,4.750703935448907
-2023Q4,1,FAB-Gate (group version),combination,6.72,5.338389168016294
-2024Q1,1,FAB-Gate (group version),combination,5.66,6.349959170089843
-2024Q2,1,FAB-Gate (group version),combination,6.93,6.060095762216275
-2024Q3,1,FAB-Gate (group version),combination,7.4,6.764080826647675
-2024Q4,1,FAB-Gate (group version),combination,7.55,6.887777815433792
-2025Q1,1,FAB-Gate (group version),combination,6.93,6.811370695369597
-2025Q2,1,FAB-Gate (group version),combination,7.96,6.812884108547106
-2025Q3,1,FAB-Gate (group version),combination,8.23,7.381511754044249
-2025Q4,1,FAB-Gate (group version),combination,8.46,8.002095290459692
-2026Q1,1,FAB-Gate (group version),combination,7.83,7.3906699112912575
-2026Q2,1,FAB-Gate (group version),combination,8.39,7.419487523643332
-2026Q3,1,FAB-Gate (group version),combination,9.95,8.41689091704859
-2019Q1,1,FAB-Gate (Chronos-2+cov anchor),combination,6.79,7.293177916546534
-2019Q2,1,FAB-Gate (Chronos-2+cov anchor),combination,6.71,7.118237071601358
-2019Q3,1,FAB-Gate (Chronos-2+cov anchor),combination,7.31,7.2537130823008305
-2019Q4,1,FAB-Gate (Chronos-2+cov anchor),combination,6.97,7.343916588185596
-2020Q1,1,FAB-Gate (Chronos-2+cov anchor),combination,3.82,6.556983339138535
-2020Q2,1,FAB-Gate (Chronos-2+cov anchor),combination,0.36,-5.895371081228653
-2020Q3,1,FAB-Gate (Chronos-2+cov anchor),combination,2.62,2.8308916275832257
-2020Q4,1,FAB-Gate (Chronos-2+cov anchor),combination,4.48,4.391609492806174
-2021Q1,1,FAB-Gate (Chronos-2+cov anchor),combination,4.48,7.442901638187349
-2021Q2,1,FAB-Gate (Chronos-2+cov anchor),combination,6.61,8.430252744976505
-2021Q3,1,FAB-Gate (Chronos-2+cov anchor),combination,-6.17,2.881800770587202
-2021Q4,1,FAB-Gate (Chronos-2+cov anchor),combination,5.22,-3.5976672962659526
-2022Q1,1,FAB-Gate (Chronos-2+cov anchor),combination,5.03,4.114517698539983
-2022Q2,1,FAB-Gate (Chronos-2+cov anchor),combination,7.72,6.625824743281259
-2022Q3,1,FAB-Gate (Chronos-2+cov anchor),combination,13.67,11.604096182145518
-2022Q4,1,FAB-Gate (Chronos-2+cov anchor),combination,5.92,6.0613264361367225
-2023Q1,1,FAB-Gate (Chronos-2+cov anchor),combination,3.32,6.312926712985717
-2023Q2,1,FAB-Gate (Chronos-2+cov anchor),combination,4.14,4.323743010367749
-2023Q3,1,FAB-Gate (Chronos-2+cov anchor),combination,5.33,4.772740092885988
-2023Q4,1,FAB-Gate (Chronos-2+cov anchor),combination,6.72,5.201351379750119
-2024Q1,1,FAB-Gate (Chronos-2+cov anchor),combination,5.66,7.002345389924487
-2024Q2,1,FAB-Gate (Chronos-2+cov anchor),combination,6.93,6.012771452006809
-2024Q3,1,FAB-Gate (Chronos-2+cov anchor),combination,7.4,6.677031153289281
-2024Q4,1,FAB-Gate (Chronos-2+cov anchor),combination,7.55,6.622624544969516
-2025Q1,1,FAB-Gate (Chronos-2+cov anchor),combination,6.93,6.789349490966458
-2025Q2,1,FAB-Gate (Chronos-2+cov anchor),combination,7.96,6.730035524687819
-2025Q3,1,FAB-Gate (Chronos-2+cov anchor),combination,8.23,6.976145309808122
-2025Q4,1,FAB-Gate (Chronos-2+cov anchor),combination,8.46,7.835829038602988
-2026Q1,1,FAB-Gate (Chronos-2+cov anchor),combination,7.83,7.025268642435967
-2026Q2,1,FAB-Gate (Chronos-2+cov anchor),combination,8.39,7.49670246195685
-2026Q3,1,FAB-Gate (Chronos-2+cov anchor),combination,9.95,8.600652866639093
+2019Q1,1,Disagreement gate,combination,6.79,7.031070544262598
+2019Q2,1,Disagreement gate,combination,6.71,7.199467712012735
+2019Q3,1,Disagreement gate,combination,7.31,7.416408490168262
+2019Q4,1,Disagreement gate,combination,6.97,7.4261476329548834
+2020Q1,1,Disagreement gate,combination,3.82,6.737126825842969
+2020Q2,1,Disagreement gate,combination,0.36,-5.895371081228657
+2020Q3,1,Disagreement gate,combination,2.62,3.166429219458631
+2020Q4,1,Disagreement gate,combination,4.48,4.798077776900249
+2021Q1,1,Disagreement gate,combination,4.48,7.296186164992696
+2021Q2,1,Disagreement gate,combination,6.61,8.423432733305969
+2021Q3,1,Disagreement gate,combination,-6.17,3.685673931308642
+2021Q4,1,Disagreement gate,combination,5.22,-3.574693755024005
+2022Q1,1,Disagreement gate,combination,5.03,5.012796199425708
+2022Q2,1,Disagreement gate,combination,7.72,5.796970196978074
+2022Q3,1,Disagreement gate,combination,13.67,11.729147472218015
+2022Q4,1,Disagreement gate,combination,5.92,6.1005500097854295
+2023Q1,1,Disagreement gate,combination,3.32,6.216260588085047
+2023Q2,1,Disagreement gate,combination,4.14,4.768838988345802
+2023Q3,1,Disagreement gate,combination,5.33,4.7508080856478685
+2023Q4,1,Disagreement gate,combination,6.72,5.482753822287986
+2024Q1,1,Disagreement gate,combination,5.66,5.726715672331594
+2024Q2,1,Disagreement gate,combination,6.93,6.098760247408914
+2024Q3,1,Disagreement gate,combination,7.4,6.830815306459771
+2024Q4,1,Disagreement gate,combination,7.55,7.0529248944757255
+2025Q1,1,Disagreement gate,combination,6.93,6.784373989083755
+2025Q2,1,Disagreement gate,combination,7.96,6.60599164148301
+2025Q3,1,Disagreement gate,combination,8.23,7.007872013415522
+2025Q4,1,Disagreement gate,combination,8.46,7.97158528560733
+2026Q1,1,Disagreement gate,combination,7.83,7.287020066124252
+2026Q2,1,Disagreement gate,combination,8.39,6.858120016111008
+2026Q3,1,Disagreement gate,combination,9.95,8.165916977738016
+2019Q1,1,Disagreement gate (group version),combination,6.79,7.003570593366955
+2019Q2,1,Disagreement gate (group version),combination,6.71,7.117163207813008
+2019Q3,1,Disagreement gate (group version),combination,7.31,7.197994088643396
+2019Q4,1,Disagreement gate (group version),combination,6.97,7.343183961092615
+2020Q1,1,Disagreement gate (group version),combination,3.82,6.442885106901281
+2020Q2,1,Disagreement gate (group version),combination,0.36,-0.1699244214245494
+2020Q3,1,Disagreement gate (group version),combination,2.62,3.813787829832811
+2020Q4,1,Disagreement gate (group version),combination,4.48,4.480638525798863
+2021Q1,1,Disagreement gate (group version),combination,4.48,5.586659688798058
+2021Q2,1,Disagreement gate (group version),combination,6.61,6.922508943715213
+2021Q3,1,Disagreement gate (group version),combination,-6.17,4.27712925152921
+2021Q4,1,Disagreement gate (group version),combination,5.22,-2.894949166930178
+2022Q1,1,Disagreement gate (group version),combination,5.03,2.7564798915149376
+2022Q2,1,Disagreement gate (group version),combination,7.72,6.212322858688292
+2022Q3,1,Disagreement gate (group version),combination,13.67,8.698968220123097
+2022Q4,1,Disagreement gate (group version),combination,5.92,9.143914709130163
+2023Q1,1,Disagreement gate (group version),combination,3.32,5.738768503034905
+2023Q2,1,Disagreement gate (group version),combination,4.14,4.464117393427177
+2023Q3,1,Disagreement gate (group version),combination,5.33,4.750703935448907
+2023Q4,1,Disagreement gate (group version),combination,6.72,5.338389168016294
+2024Q1,1,Disagreement gate (group version),combination,5.66,6.349959170089843
+2024Q2,1,Disagreement gate (group version),combination,6.93,6.060095762216275
+2024Q3,1,Disagreement gate (group version),combination,7.4,6.764080826647675
+2024Q4,1,Disagreement gate (group version),combination,7.55,6.887777815433792
+2025Q1,1,Disagreement gate (group version),combination,6.93,6.811370695369597
+2025Q2,1,Disagreement gate (group version),combination,7.96,6.812884108547106
+2025Q3,1,Disagreement gate (group version),combination,8.23,7.381511754044249
+2025Q4,1,Disagreement gate (group version),combination,8.46,8.002095290459692
+2026Q1,1,Disagreement gate (group version),combination,7.83,7.3906699112912575
+2026Q2,1,Disagreement gate (group version),combination,8.39,7.419487523643332
+2026Q3,1,Disagreement gate (group version),combination,9.95,8.41689091704859
+2019Q1,1,Disagreement gate (Chronos-2+cov anchor),combination,6.79,7.293177916546534
+2019Q2,1,Disagreement gate (Chronos-2+cov anchor),combination,6.71,7.118237071601358
+2019Q3,1,Disagreement gate (Chronos-2+cov anchor),combination,7.31,7.2537130823008305
+2019Q4,1,Disagreement gate (Chronos-2+cov anchor),combination,6.97,7.343916588185596
+2020Q1,1,Disagreement gate (Chronos-2+cov anchor),combination,3.82,6.556983339138535
+2020Q2,1,Disagreement gate (Chronos-2+cov anchor),combination,0.36,-5.895371081228653
+2020Q3,1,Disagreement gate (Chronos-2+cov anchor),combination,2.62,2.8308916275832257
+2020Q4,1,Disagreement gate (Chronos-2+cov anchor),combination,4.48,4.391609492806174
+2021Q1,1,Disagreement gate (Chronos-2+cov anchor),combination,4.48,7.442901638187349
+2021Q2,1,Disagreement gate (Chronos-2+cov anchor),combination,6.61,8.430252744976505
+2021Q3,1,Disagreement gate (Chronos-2+cov anchor),combination,-6.17,2.881800770587202
+2021Q4,1,Disagreement gate (Chronos-2+cov anchor),combination,5.22,-3.5976672962659526
+2022Q1,1,Disagreement gate (Chronos-2+cov anchor),combination,5.03,4.114517698539983
+2022Q2,1,Disagreement gate (Chronos-2+cov anchor),combination,7.72,6.625824743281259
+2022Q3,1,Disagreement gate (Chronos-2+cov anchor),combination,13.67,11.604096182145518
+2022Q4,1,Disagreement gate (Chronos-2+cov anchor),combination,5.92,6.0613264361367225
+2023Q1,1,Disagreement gate (Chronos-2+cov anchor),combination,3.32,6.312926712985717
+2023Q2,1,Disagreement gate (Chronos-2+cov anchor),combination,4.14,4.323743010367749
+2023Q3,1,Disagreement gate (Chronos-2+cov anchor),combination,5.33,4.772740092885988
+2023Q4,1,Disagreement gate (Chronos-2+cov anchor),combination,6.72,5.201351379750119
+2024Q1,1,Disagreement gate (Chronos-2+cov anchor),combination,5.66,7.002345389924487
+2024Q2,1,Disagreement gate (Chronos-2+cov anchor),combination,6.93,6.012771452006809
+2024Q3,1,Disagreement gate (Chronos-2+cov anchor),combination,7.4,6.677031153289281
+2024Q4,1,Disagreement gate (Chronos-2+cov anchor),combination,7.55,6.622624544969516
+2025Q1,1,Disagreement gate (Chronos-2+cov anchor),combination,6.93,6.789349490966458
+2025Q2,1,Disagreement gate (Chronos-2+cov anchor),combination,7.96,6.730035524687819
+2025Q3,1,Disagreement gate (Chronos-2+cov anchor),combination,8.23,6.976145309808122
+2025Q4,1,Disagreement gate (Chronos-2+cov anchor),combination,8.46,7.835829038602988
+2026Q1,1,Disagreement gate (Chronos-2+cov anchor),combination,7.83,7.025268642435967
+2026Q2,1,Disagreement gate (Chronos-2+cov anchor),combination,8.39,7.49670246195685
+2026Q3,1,Disagreement gate (Chronos-2+cov anchor),combination,9.95,8.600652866639093
 2019Q1,1,"Oracle (EN in 2020-22, TimesFM otherwise; infeasible)",combination,6.79,6.437115669250488
 2019Q2,1,"Oracle (EN in 2020-22, TimesFM otherwise; infeasible)",combination,6.71,7.144224643707275
 2019Q3,1,"Oracle (EN in 2020-22, TimesFM otherwise; infeasible)",combination,7.31,7.3410491943359375
@@ -1115,99 +1115,99 @@ quarter,h,model,info,y,pred
 2026Q1,2,Static NNLS,combination,7.83,7.397863024869145
 2026Q2,2,Static NNLS,combination,8.39,7.188504424284209
 2026Q3,2,Static NNLS,combination,9.95,7.410257454056279
-2019Q1,2,FAB-Gate,combination,6.79,6.868645106712993
-2019Q2,2,FAB-Gate,combination,6.71,7.120135718108611
-2019Q3,2,FAB-Gate,combination,7.31,7.188880624506157
-2019Q4,2,FAB-Gate,combination,6.97,7.338173908229817
-2020Q1,2,FAB-Gate,combination,3.82,6.791289835435878
-2020Q2,2,FAB-Gate,combination,0.36,-1.5487734892360443
-2020Q3,2,FAB-Gate,combination,2.62,3.287159208721541
-2020Q4,2,FAB-Gate,combination,4.48,4.861891374050518
-2021Q1,2,FAB-Gate,combination,4.48,6.697260596250712
-2021Q2,2,FAB-Gate,combination,6.61,5.362883220081507
-2021Q3,2,FAB-Gate,combination,-6.17,2.6220691013959767
-2021Q4,2,FAB-Gate,combination,5.22,-2.319390611625965
-2022Q1,2,FAB-Gate,combination,5.03,5.215543099312515
-2022Q2,2,FAB-Gate,combination,7.72,6.211150822986884
-2022Q3,2,FAB-Gate,combination,13.67,13.351853124569736
-2022Q4,2,FAB-Gate,combination,5.92,7.596370021993927
-2023Q1,2,FAB-Gate,combination,3.32,6.136987376723557
-2023Q2,2,FAB-Gate,combination,4.14,4.767861894399841
-2023Q3,2,FAB-Gate,combination,5.33,4.7473970360064826
-2023Q4,2,FAB-Gate,combination,6.72,5.498323207081109
-2024Q1,2,FAB-Gate,combination,5.66,5.678739048018132
-2024Q2,2,FAB-Gate,combination,6.93,6.105174393412218
-2024Q3,2,FAB-Gate,combination,7.4,6.829413372621508
-2024Q4,2,FAB-Gate,combination,7.55,7.128523596309212
-2025Q1,2,FAB-Gate,combination,6.93,6.443420892132648
-2025Q2,2,FAB-Gate,combination,7.96,6.9963885546482825
-2025Q3,2,FAB-Gate,combination,8.23,7.257961379856705
-2025Q4,2,FAB-Gate,combination,8.46,7.292066206710002
-2026Q1,2,FAB-Gate,combination,7.83,7.68838702185496
-2026Q2,2,FAB-Gate,combination,8.39,7.567079096882132
-2026Q3,2,FAB-Gate,combination,9.95,7.230654916691376
-2019Q1,2,FAB-Gate (group version),combination,6.79,6.941511469562856
-2019Q2,2,FAB-Gate (group version),combination,6.71,7.08272644555638
-2019Q3,2,FAB-Gate (group version),combination,7.31,7.063979596959195
-2019Q4,2,FAB-Gate (group version),combination,6.97,7.139588376996988
-2020Q1,2,FAB-Gate (group version),combination,3.82,6.558173495731476
-2020Q2,2,FAB-Gate (group version),combination,0.36,1.99835715727248
-2020Q3,2,FAB-Gate (group version),combination,2.62,3.781540537677687
-2020Q4,2,FAB-Gate (group version),combination,4.48,5.164624372198016
-2021Q1,2,FAB-Gate (group version),combination,4.48,4.61411172423109
-2021Q2,2,FAB-Gate (group version),combination,6.61,5.775907538742744
-2021Q3,2,FAB-Gate (group version),combination,-6.17,3.8786439475065833
-2021Q4,2,FAB-Gate (group version),combination,5.22,-0.8779786140307017
-2022Q1,2,FAB-Gate (group version),combination,5.03,4.858005835463069
-2022Q2,2,FAB-Gate (group version),combination,7.72,6.491574177671718
-2022Q3,2,FAB-Gate (group version),combination,13.67,8.981916020242547
-2022Q4,2,FAB-Gate (group version),combination,5.92,9.748080336244854
-2023Q1,2,FAB-Gate (group version),combination,3.32,6.051669331898211
-2023Q2,2,FAB-Gate (group version),combination,4.14,4.584479942220185
-2023Q3,2,FAB-Gate (group version),combination,5.33,4.520091471886818
-2023Q4,2,FAB-Gate (group version),combination,6.72,5.731425793530165
-2024Q1,2,FAB-Gate (group version),combination,5.66,4.784910301911118
-2024Q2,2,FAB-Gate (group version),combination,6.93,6.164872371923695
-2024Q3,2,FAB-Gate (group version),combination,7.4,6.746117398170827
-2024Q4,2,FAB-Gate (group version),combination,7.55,6.896437736170869
-2025Q1,2,FAB-Gate (group version),combination,6.93,5.96146715635849
-2025Q2,2,FAB-Gate (group version),combination,7.96,7.196029444372051
-2025Q3,2,FAB-Gate (group version),combination,8.23,7.326147257737068
-2025Q4,2,FAB-Gate (group version),combination,8.46,7.62415418388799
-2026Q1,2,FAB-Gate (group version),combination,7.83,7.814666329866462
-2026Q2,2,FAB-Gate (group version),combination,8.39,7.967008517816072
-2026Q3,2,FAB-Gate (group version),combination,9.95,8.386771320737282
-2019Q1,2,FAB-Gate (Chronos-2+cov anchor),combination,6.79,7.147459660927471
-2019Q2,2,FAB-Gate (Chronos-2+cov anchor),combination,6.71,7.058982783080535
-2019Q3,2,FAB-Gate (Chronos-2+cov anchor),combination,7.31,7.029135884973687
-2019Q4,2,FAB-Gate (Chronos-2+cov anchor),combination,6.97,7.241545480724324
-2020Q1,2,FAB-Gate (Chronos-2+cov anchor),combination,3.82,6.551987437028142
-2020Q2,2,FAB-Gate (Chronos-2+cov anchor),combination,0.36,-1.5487731979478685
-2020Q3,2,FAB-Gate (Chronos-2+cov anchor),combination,2.62,2.418773542203456
-2020Q4,2,FAB-Gate (Chronos-2+cov anchor),combination,4.48,4.890071555762437
-2021Q1,2,FAB-Gate (Chronos-2+cov anchor),combination,4.48,7.00388993571395
-2021Q2,2,FAB-Gate (Chronos-2+cov anchor),combination,6.61,6.031286744509015
-2021Q3,2,FAB-Gate (Chronos-2+cov anchor),combination,-6.17,2.357593552347329
-2021Q4,2,FAB-Gate (Chronos-2+cov anchor),combination,5.22,-2.359935369432571
-2022Q1,2,FAB-Gate (Chronos-2+cov anchor),combination,5.03,4.480118260914168
-2022Q2,2,FAB-Gate (Chronos-2+cov anchor),combination,7.72,7.19682292211143
-2022Q3,2,FAB-Gate (Chronos-2+cov anchor),combination,13.67,13.463086853441578
-2022Q4,2,FAB-Gate (Chronos-2+cov anchor),combination,5.92,6.603639909297786
-2023Q1,2,FAB-Gate (Chronos-2+cov anchor),combination,3.32,6.419560747868585
-2023Q2,2,FAB-Gate (Chronos-2+cov anchor),combination,4.14,4.7390300188630405
-2023Q3,2,FAB-Gate (Chronos-2+cov anchor),combination,5.33,4.508535112301901
-2023Q4,2,FAB-Gate (Chronos-2+cov anchor),combination,6.72,5.929188598839099
-2024Q1,2,FAB-Gate (Chronos-2+cov anchor),combination,5.66,4.1699603398637
-2024Q2,2,FAB-Gate (Chronos-2+cov anchor),combination,6.93,6.227505580870075
-2024Q3,2,FAB-Gate (Chronos-2+cov anchor),combination,7.4,6.638933140552382
-2024Q4,2,FAB-Gate (Chronos-2+cov anchor),combination,7.55,6.559355631899619
-2025Q1,2,FAB-Gate (Chronos-2+cov anchor),combination,6.93,5.382805410929004
-2025Q2,2,FAB-Gate (Chronos-2+cov anchor),combination,7.96,7.053736821694078
-2025Q3,2,FAB-Gate (Chronos-2+cov anchor),combination,8.23,6.846904452394538
-2025Q4,2,FAB-Gate (Chronos-2+cov anchor),combination,8.46,7.091344756339323
-2026Q1,2,FAB-Gate (Chronos-2+cov anchor),combination,7.83,7.879280760439631
-2026Q2,2,FAB-Gate (Chronos-2+cov anchor),combination,8.39,7.805363043805825
-2026Q3,2,FAB-Gate (Chronos-2+cov anchor),combination,9.95,7.426151564265333
+2019Q1,2,Disagreement gate,combination,6.79,6.868645106712993
+2019Q2,2,Disagreement gate,combination,6.71,7.120135718108611
+2019Q3,2,Disagreement gate,combination,7.31,7.188880624506157
+2019Q4,2,Disagreement gate,combination,6.97,7.338173908229817
+2020Q1,2,Disagreement gate,combination,3.82,6.791289835435878
+2020Q2,2,Disagreement gate,combination,0.36,-1.5487734892360443
+2020Q3,2,Disagreement gate,combination,2.62,3.287159208721541
+2020Q4,2,Disagreement gate,combination,4.48,4.861891374050518
+2021Q1,2,Disagreement gate,combination,4.48,6.697260596250712
+2021Q2,2,Disagreement gate,combination,6.61,5.362883220081507
+2021Q3,2,Disagreement gate,combination,-6.17,2.6220691013959767
+2021Q4,2,Disagreement gate,combination,5.22,-2.319390611625965
+2022Q1,2,Disagreement gate,combination,5.03,5.215543099312515
+2022Q2,2,Disagreement gate,combination,7.72,6.211150822986884
+2022Q3,2,Disagreement gate,combination,13.67,13.351853124569736
+2022Q4,2,Disagreement gate,combination,5.92,7.596370021993927
+2023Q1,2,Disagreement gate,combination,3.32,6.136987376723557
+2023Q2,2,Disagreement gate,combination,4.14,4.767861894399841
+2023Q3,2,Disagreement gate,combination,5.33,4.7473970360064826
+2023Q4,2,Disagreement gate,combination,6.72,5.498323207081109
+2024Q1,2,Disagreement gate,combination,5.66,5.678739048018132
+2024Q2,2,Disagreement gate,combination,6.93,6.105174393412218
+2024Q3,2,Disagreement gate,combination,7.4,6.829413372621508
+2024Q4,2,Disagreement gate,combination,7.55,7.128523596309212
+2025Q1,2,Disagreement gate,combination,6.93,6.443420892132648
+2025Q2,2,Disagreement gate,combination,7.96,6.9963885546482825
+2025Q3,2,Disagreement gate,combination,8.23,7.257961379856705
+2025Q4,2,Disagreement gate,combination,8.46,7.292066206710002
+2026Q1,2,Disagreement gate,combination,7.83,7.68838702185496
+2026Q2,2,Disagreement gate,combination,8.39,7.567079096882132
+2026Q3,2,Disagreement gate,combination,9.95,7.230654916691376
+2019Q1,2,Disagreement gate (group version),combination,6.79,6.941511469562856
+2019Q2,2,Disagreement gate (group version),combination,6.71,7.08272644555638
+2019Q3,2,Disagreement gate (group version),combination,7.31,7.063979596959195
+2019Q4,2,Disagreement gate (group version),combination,6.97,7.139588376996988
+2020Q1,2,Disagreement gate (group version),combination,3.82,6.558173495731476
+2020Q2,2,Disagreement gate (group version),combination,0.36,1.99835715727248
+2020Q3,2,Disagreement gate (group version),combination,2.62,3.781540537677687
+2020Q4,2,Disagreement gate (group version),combination,4.48,5.164624372198016
+2021Q1,2,Disagreement gate (group version),combination,4.48,4.61411172423109
+2021Q2,2,Disagreement gate (group version),combination,6.61,5.775907538742744
+2021Q3,2,Disagreement gate (group version),combination,-6.17,3.8786439475065833
+2021Q4,2,Disagreement gate (group version),combination,5.22,-0.8779786140307017
+2022Q1,2,Disagreement gate (group version),combination,5.03,4.858005835463069
+2022Q2,2,Disagreement gate (group version),combination,7.72,6.491574177671718
+2022Q3,2,Disagreement gate (group version),combination,13.67,8.981916020242547
+2022Q4,2,Disagreement gate (group version),combination,5.92,9.748080336244854
+2023Q1,2,Disagreement gate (group version),combination,3.32,6.051669331898211
+2023Q2,2,Disagreement gate (group version),combination,4.14,4.584479942220185
+2023Q3,2,Disagreement gate (group version),combination,5.33,4.520091471886818
+2023Q4,2,Disagreement gate (group version),combination,6.72,5.731425793530165
+2024Q1,2,Disagreement gate (group version),combination,5.66,4.784910301911118
+2024Q2,2,Disagreement gate (group version),combination,6.93,6.164872371923695
+2024Q3,2,Disagreement gate (group version),combination,7.4,6.746117398170827
+2024Q4,2,Disagreement gate (group version),combination,7.55,6.896437736170869
+2025Q1,2,Disagreement gate (group version),combination,6.93,5.96146715635849
+2025Q2,2,Disagreement gate (group version),combination,7.96,7.196029444372051
+2025Q3,2,Disagreement gate (group version),combination,8.23,7.326147257737068
+2025Q4,2,Disagreement gate (group version),combination,8.46,7.62415418388799
+2026Q1,2,Disagreement gate (group version),combination,7.83,7.814666329866462
+2026Q2,2,Disagreement gate (group version),combination,8.39,7.967008517816072
+2026Q3,2,Disagreement gate (group version),combination,9.95,8.386771320737282
+2019Q1,2,Disagreement gate (Chronos-2+cov anchor),combination,6.79,7.147459660927471
+2019Q2,2,Disagreement gate (Chronos-2+cov anchor),combination,6.71,7.058982783080535
+2019Q3,2,Disagreement gate (Chronos-2+cov anchor),combination,7.31,7.029135884973687
+2019Q4,2,Disagreement gate (Chronos-2+cov anchor),combination,6.97,7.241545480724324
+2020Q1,2,Disagreement gate (Chronos-2+cov anchor),combination,3.82,6.551987437028142
+2020Q2,2,Disagreement gate (Chronos-2+cov anchor),combination,0.36,-1.5487731979478685
+2020Q3,2,Disagreement gate (Chronos-2+cov anchor),combination,2.62,2.418773542203456
+2020Q4,2,Disagreement gate (Chronos-2+cov anchor),combination,4.48,4.890071555762437
+2021Q1,2,Disagreement gate (Chronos-2+cov anchor),combination,4.48,7.00388993571395
+2021Q2,2,Disagreement gate (Chronos-2+cov anchor),combination,6.61,6.031286744509015
+2021Q3,2,Disagreement gate (Chronos-2+cov anchor),combination,-6.17,2.357593552347329
+2021Q4,2,Disagreement gate (Chronos-2+cov anchor),combination,5.22,-2.359935369432571
+2022Q1,2,Disagreement gate (Chronos-2+cov anchor),combination,5.03,4.480118260914168
+2022Q2,2,Disagreement gate (Chronos-2+cov anchor),combination,7.72,7.19682292211143
+2022Q3,2,Disagreement gate (Chronos-2+cov anchor),combination,13.67,13.463086853441578
+2022Q4,2,Disagreement gate (Chronos-2+cov anchor),combination,5.92,6.603639909297786
+2023Q1,2,Disagreement gate (Chronos-2+cov anchor),combination,3.32,6.419560747868585
+2023Q2,2,Disagreement gate (Chronos-2+cov anchor),combination,4.14,4.7390300188630405
+2023Q3,2,Disagreement gate (Chronos-2+cov anchor),combination,5.33,4.508535112301901
+2023Q4,2,Disagreement gate (Chronos-2+cov anchor),combination,6.72,5.929188598839099
+2024Q1,2,Disagreement gate (Chronos-2+cov anchor),combination,5.66,4.1699603398637
+2024Q2,2,Disagreement gate (Chronos-2+cov anchor),combination,6.93,6.227505580870075
+2024Q3,2,Disagreement gate (Chronos-2+cov anchor),combination,7.4,6.638933140552382
+2024Q4,2,Disagreement gate (Chronos-2+cov anchor),combination,7.55,6.559355631899619
+2025Q1,2,Disagreement gate (Chronos-2+cov anchor),combination,6.93,5.382805410929004
+2025Q2,2,Disagreement gate (Chronos-2+cov anchor),combination,7.96,7.053736821694078
+2025Q3,2,Disagreement gate (Chronos-2+cov anchor),combination,8.23,6.846904452394538
+2025Q4,2,Disagreement gate (Chronos-2+cov anchor),combination,8.46,7.091344756339323
+2026Q1,2,Disagreement gate (Chronos-2+cov anchor),combination,7.83,7.879280760439631
+2026Q2,2,Disagreement gate (Chronos-2+cov anchor),combination,8.39,7.805363043805825
+2026Q3,2,Disagreement gate (Chronos-2+cov anchor),combination,9.95,7.426151564265333
 2019Q1,2,"Oracle (EN in 2020-22, TimesFM otherwise; infeasible)",combination,6.79,6.437115669250488
 2019Q2,2,"Oracle (EN in 2020-22, TimesFM otherwise; infeasible)",combination,6.71,7.144224643707275
 2019Q3,2,"Oracle (EN in 2020-22, TimesFM otherwise; infeasible)",combination,7.31,7.3410491943359375
@@ -1456,99 +1456,99 @@ quarter,h,model,info,y,pred
 2026Q1,3,Static NNLS,combination,7.83,6.4439896289879135
 2026Q2,3,Static NNLS,combination,8.39,6.766664348377643
 2026Q3,3,Static NNLS,combination,9.95,7.073068641186573
-2019Q1,3,FAB-Gate,combination,6.79,6.863959383105758
-2019Q2,3,FAB-Gate,combination,6.71,7.122081909948028
-2019Q3,3,FAB-Gate,combination,7.31,7.228125930523709
-2019Q4,3,FAB-Gate,combination,6.97,7.338173908229817
-2020Q1,3,FAB-Gate,combination,3.82,6.791289835435878
-2020Q2,3,FAB-Gate,combination,0.36,-1.5260794193741098
-2020Q3,3,FAB-Gate,combination,2.62,3.0854949826700726
-2020Q4,3,FAB-Gate,combination,4.48,4.864359839706344
-2021Q1,3,FAB-Gate,combination,4.48,6.9510692606289535
-2021Q2,3,FAB-Gate,combination,6.61,5.367083295641285
-2021Q3,3,FAB-Gate,combination,-6.17,2.541009331971032
-2021Q4,3,FAB-Gate,combination,5.22,-2.193416586402856
-2022Q1,3,FAB-Gate,combination,5.03,5.223195287647982
-2022Q2,3,FAB-Gate,combination,7.72,6.275173250345533
-2022Q3,3,FAB-Gate,combination,13.67,13.35857749131232
-2022Q4,3,FAB-Gate,combination,5.92,6.810742897168458
-2023Q1,3,FAB-Gate,combination,3.32,6.130625654713209
-2023Q2,3,FAB-Gate,combination,4.14,4.767861894399841
-2023Q3,3,FAB-Gate,combination,5.33,4.748752937132485
-2023Q4,3,FAB-Gate,combination,6.72,5.49935786453209
-2024Q1,3,FAB-Gate,combination,5.66,5.678739048018132
-2024Q2,3,FAB-Gate,combination,6.93,6.105174393412218
-2024Q3,3,FAB-Gate,combination,7.4,6.812796317738624
-2024Q4,3,FAB-Gate,combination,7.55,7.196021994324411
-2025Q1,3,FAB-Gate,combination,6.93,6.7833851958134845
-2025Q2,3,FAB-Gate,combination,7.96,6.99971286414287
-2025Q3,3,FAB-Gate,combination,8.23,7.466141925731989
-2025Q4,3,FAB-Gate,combination,8.46,7.245506979610507
-2026Q1,3,FAB-Gate,combination,7.83,7.084117645375778
-2026Q2,3,FAB-Gate,combination,8.39,7.405742556166736
-2026Q3,3,FAB-Gate,combination,9.95,7.011253130430991
-2019Q1,3,FAB-Gate (group version),combination,6.79,6.939382413339378
-2019Q2,3,FAB-Gate (group version),combination,6.71,7.083894848063308
-2019Q3,3,FAB-Gate (group version),combination,7.31,7.080816778814711
-2019Q4,3,FAB-Gate (group version),combination,6.97,7.140882575414652
-2020Q1,3,FAB-Gate (group version),combination,3.82,6.513918647940688
-2020Q2,3,FAB-Gate (group version),combination,0.36,2.009483038123865
-2020Q3,3,FAB-Gate (group version),combination,2.62,3.754746214784
-2020Q4,3,FAB-Gate (group version),combination,4.48,5.179797345567746
-2021Q1,3,FAB-Gate (group version),combination,4.48,4.731791348549122
-2021Q2,3,FAB-Gate (group version),combination,6.61,5.775642847737995
-2021Q3,3,FAB-Gate (group version),combination,-6.17,3.902835272834778
-2021Q4,3,FAB-Gate (group version),combination,5.22,-0.8833130969248124
-2022Q1,3,FAB-Gate (group version),combination,5.03,4.818993367729324
-2022Q2,3,FAB-Gate (group version),combination,7.72,6.474802628005408
-2022Q3,3,FAB-Gate (group version),combination,13.67,8.950110700272777
-2022Q4,3,FAB-Gate (group version),combination,5.92,9.61639082026541
-2023Q1,3,FAB-Gate (group version),combination,3.32,6.0513197681221245
-2023Q2,3,FAB-Gate (group version),combination,4.14,4.589309067001183
-2023Q3,3,FAB-Gate (group version),combination,5.33,4.52534395611084
-2023Q4,3,FAB-Gate (group version),combination,6.72,5.716648638693688
-2024Q1,3,FAB-Gate (group version),combination,5.66,4.766344267305289
-2024Q2,3,FAB-Gate (group version),combination,6.93,6.162331816761565
-2024Q3,3,FAB-Gate (group version),combination,7.4,6.647651682140969
-2024Q4,3,FAB-Gate (group version),combination,7.55,6.993420041338685
-2025Q1,3,FAB-Gate (group version),combination,6.93,6.860982259761223
-2025Q2,3,FAB-Gate (group version),combination,7.96,7.150128343906009
-2025Q3,3,FAB-Gate (group version),combination,8.23,7.330805785657356
-2025Q4,3,FAB-Gate (group version),combination,8.46,7.592680882045983
-2026Q1,3,FAB-Gate (group version),combination,7.83,7.161666661911248
-2026Q2,3,FAB-Gate (group version),combination,8.39,7.908536642141173
-2026Q3,3,FAB-Gate (group version),combination,9.95,8.29922042218141
-2019Q1,3,FAB-Gate (Chronos-2+cov anchor),combination,6.79,7.143201548480514
-2019Q2,3,FAB-Gate (Chronos-2+cov anchor),combination,6.71,7.06131958809439
-2019Q3,3,FAB-Gate (Chronos-2+cov anchor),combination,7.31,7.06870133335574
-2019Q4,3,FAB-Gate (Chronos-2+cov anchor),combination,6.97,7.243377375408162
-2020Q1,3,FAB-Gate (Chronos-2+cov anchor),combination,3.82,6.562107339852369
-2020Q2,3,FAB-Gate (Chronos-2+cov anchor),combination,0.36,-1.5260791659041757
-2020Q3,3,FAB-Gate (Chronos-2+cov anchor),combination,2.62,2.377851568867664
-2020Q4,3,FAB-Gate (Chronos-2+cov anchor),combination,4.48,5.002448284282233
-2021Q1,3,FAB-Gate (Chronos-2+cov anchor),combination,4.48,7.172852803032485
-2021Q2,3,FAB-Gate (Chronos-2+cov anchor),combination,6.61,6.082359757643869
-2021Q3,3,FAB-Gate (Chronos-2+cov anchor),combination,-6.17,2.183647017009764
-2021Q4,3,FAB-Gate (Chronos-2+cov anchor),combination,5.22,-2.2254303857668534
-2022Q1,3,FAB-Gate (Chronos-2+cov anchor),combination,5.03,4.459554068054599
-2022Q2,3,FAB-Gate (Chronos-2+cov anchor),combination,7.72,7.166363991508377
-2022Q3,3,FAB-Gate (Chronos-2+cov anchor),combination,13.67,13.467444450499492
-2022Q4,3,FAB-Gate (Chronos-2+cov anchor),combination,5.92,6.029421722715339
-2023Q1,3,FAB-Gate (Chronos-2+cov anchor),combination,3.32,6.337387658016024
-2023Q2,3,FAB-Gate (Chronos-2+cov anchor),combination,4.14,4.7005054012677
-2023Q3,3,FAB-Gate (Chronos-2+cov anchor),combination,5.33,4.515238732405564
-2023Q4,3,FAB-Gate (Chronos-2+cov anchor),combination,6.72,5.911037779026019
-2024Q1,3,FAB-Gate (Chronos-2+cov anchor),combination,5.66,4.126555475720551
-2024Q2,3,FAB-Gate (Chronos-2+cov anchor),combination,6.93,6.222573311618325
-2024Q3,3,FAB-Gate (Chronos-2+cov anchor),combination,7.4,6.432960190448314
-2024Q4,3,FAB-Gate (Chronos-2+cov anchor),combination,7.55,6.71342272069337
-2025Q1,3,FAB-Gate (Chronos-2+cov anchor),combination,6.93,6.887544251737376
-2025Q2,3,FAB-Gate (Chronos-2+cov anchor),combination,7.96,7.003305541187527
-2025Q3,3,FAB-Gate (Chronos-2+cov anchor),combination,8.23,6.880852308116448
-2025Q4,3,FAB-Gate (Chronos-2+cov anchor),combination,8.46,7.04281058229842
-2026Q1,3,FAB-Gate (Chronos-2+cov anchor),combination,7.83,6.592510365185176
-2026Q2,3,FAB-Gate (Chronos-2+cov anchor),combination,8.39,7.711347124241973
-2026Q3,3,FAB-Gate (Chronos-2+cov anchor),combination,9.95,7.422083889189432
+2019Q1,3,Disagreement gate,combination,6.79,6.863959383105758
+2019Q2,3,Disagreement gate,combination,6.71,7.122081909948028
+2019Q3,3,Disagreement gate,combination,7.31,7.228125930523709
+2019Q4,3,Disagreement gate,combination,6.97,7.338173908229817
+2020Q1,3,Disagreement gate,combination,3.82,6.791289835435878
+2020Q2,3,Disagreement gate,combination,0.36,-1.5260794193741098
+2020Q3,3,Disagreement gate,combination,2.62,3.0854949826700726
+2020Q4,3,Disagreement gate,combination,4.48,4.864359839706344
+2021Q1,3,Disagreement gate,combination,4.48,6.9510692606289535
+2021Q2,3,Disagreement gate,combination,6.61,5.367083295641285
+2021Q3,3,Disagreement gate,combination,-6.17,2.541009331971032
+2021Q4,3,Disagreement gate,combination,5.22,-2.193416586402856
+2022Q1,3,Disagreement gate,combination,5.03,5.223195287647982
+2022Q2,3,Disagreement gate,combination,7.72,6.275173250345533
+2022Q3,3,Disagreement gate,combination,13.67,13.35857749131232
+2022Q4,3,Disagreement gate,combination,5.92,6.810742897168458
+2023Q1,3,Disagreement gate,combination,3.32,6.130625654713209
+2023Q2,3,Disagreement gate,combination,4.14,4.767861894399841
+2023Q3,3,Disagreement gate,combination,5.33,4.748752937132485
+2023Q4,3,Disagreement gate,combination,6.72,5.49935786453209
+2024Q1,3,Disagreement gate,combination,5.66,5.678739048018132
+2024Q2,3,Disagreement gate,combination,6.93,6.105174393412218
+2024Q3,3,Disagreement gate,combination,7.4,6.812796317738624
+2024Q4,3,Disagreement gate,combination,7.55,7.196021994324411
+2025Q1,3,Disagreement gate,combination,6.93,6.7833851958134845
+2025Q2,3,Disagreement gate,combination,7.96,6.99971286414287
+2025Q3,3,Disagreement gate,combination,8.23,7.466141925731989
+2025Q4,3,Disagreement gate,combination,8.46,7.245506979610507
+2026Q1,3,Disagreement gate,combination,7.83,7.084117645375778
+2026Q2,3,Disagreement gate,combination,8.39,7.405742556166736
+2026Q3,3,Disagreement gate,combination,9.95,7.011253130430991
+2019Q1,3,Disagreement gate (group version),combination,6.79,6.939382413339378
+2019Q2,3,Disagreement gate (group version),combination,6.71,7.083894848063308
+2019Q3,3,Disagreement gate (group version),combination,7.31,7.080816778814711
+2019Q4,3,Disagreement gate (group version),combination,6.97,7.140882575414652
+2020Q1,3,Disagreement gate (group version),combination,3.82,6.513918647940688
+2020Q2,3,Disagreement gate (group version),combination,0.36,2.009483038123865
+2020Q3,3,Disagreement gate (group version),combination,2.62,3.754746214784
+2020Q4,3,Disagreement gate (group version),combination,4.48,5.179797345567746
+2021Q1,3,Disagreement gate (group version),combination,4.48,4.731791348549122
+2021Q2,3,Disagreement gate (group version),combination,6.61,5.775642847737995
+2021Q3,3,Disagreement gate (group version),combination,-6.17,3.902835272834778
+2021Q4,3,Disagreement gate (group version),combination,5.22,-0.8833130969248124
+2022Q1,3,Disagreement gate (group version),combination,5.03,4.818993367729324
+2022Q2,3,Disagreement gate (group version),combination,7.72,6.474802628005408
+2022Q3,3,Disagreement gate (group version),combination,13.67,8.950110700272777
+2022Q4,3,Disagreement gate (group version),combination,5.92,9.61639082026541
+2023Q1,3,Disagreement gate (group version),combination,3.32,6.0513197681221245
+2023Q2,3,Disagreement gate (group version),combination,4.14,4.589309067001183
+2023Q3,3,Disagreement gate (group version),combination,5.33,4.52534395611084
+2023Q4,3,Disagreement gate (group version),combination,6.72,5.716648638693688
+2024Q1,3,Disagreement gate (group version),combination,5.66,4.766344267305289
+2024Q2,3,Disagreement gate (group version),combination,6.93,6.162331816761565
+2024Q3,3,Disagreement gate (group version),combination,7.4,6.647651682140969
+2024Q4,3,Disagreement gate (group version),combination,7.55,6.993420041338685
+2025Q1,3,Disagreement gate (group version),combination,6.93,6.860982259761223
+2025Q2,3,Disagreement gate (group version),combination,7.96,7.150128343906009
+2025Q3,3,Disagreement gate (group version),combination,8.23,7.330805785657356
+2025Q4,3,Disagreement gate (group version),combination,8.46,7.592680882045983
+2026Q1,3,Disagreement gate (group version),combination,7.83,7.161666661911248
+2026Q2,3,Disagreement gate (group version),combination,8.39,7.908536642141173
+2026Q3,3,Disagreement gate (group version),combination,9.95,8.29922042218141
+2019Q1,3,Disagreement gate (Chronos-2+cov anchor),combination,6.79,7.143201548480514
+2019Q2,3,Disagreement gate (Chronos-2+cov anchor),combination,6.71,7.06131958809439
+2019Q3,3,Disagreement gate (Chronos-2+cov anchor),combination,7.31,7.06870133335574
+2019Q4,3,Disagreement gate (Chronos-2+cov anchor),combination,6.97,7.243377375408162
+2020Q1,3,Disagreement gate (Chronos-2+cov anchor),combination,3.82,6.562107339852369
+2020Q2,3,Disagreement gate (Chronos-2+cov anchor),combination,0.36,-1.5260791659041757
+2020Q3,3,Disagreement gate (Chronos-2+cov anchor),combination,2.62,2.377851568867664
+2020Q4,3,Disagreement gate (Chronos-2+cov anchor),combination,4.48,5.002448284282233
+2021Q1,3,Disagreement gate (Chronos-2+cov anchor),combination,4.48,7.172852803032485
+2021Q2,3,Disagreement gate (Chronos-2+cov anchor),combination,6.61,6.082359757643869
+2021Q3,3,Disagreement gate (Chronos-2+cov anchor),combination,-6.17,2.183647017009764
+2021Q4,3,Disagreement gate (Chronos-2+cov anchor),combination,5.22,-2.2254303857668534
+2022Q1,3,Disagreement gate (Chronos-2+cov anchor),combination,5.03,4.459554068054599
+2022Q2,3,Disagreement gate (Chronos-2+cov anchor),combination,7.72,7.166363991508377
+2022Q3,3,Disagreement gate (Chronos-2+cov anchor),combination,13.67,13.467444450499492
+2022Q4,3,Disagreement gate (Chronos-2+cov anchor),combination,5.92,6.029421722715339
+2023Q1,3,Disagreement gate (Chronos-2+cov anchor),combination,3.32,6.337387658016024
+2023Q2,3,Disagreement gate (Chronos-2+cov anchor),combination,4.14,4.7005054012677
+2023Q3,3,Disagreement gate (Chronos-2+cov anchor),combination,5.33,4.515238732405564
+2023Q4,3,Disagreement gate (Chronos-2+cov anchor),combination,6.72,5.911037779026019
+2024Q1,3,Disagreement gate (Chronos-2+cov anchor),combination,5.66,4.126555475720551
+2024Q2,3,Disagreement gate (Chronos-2+cov anchor),combination,6.93,6.222573311618325
+2024Q3,3,Disagreement gate (Chronos-2+cov anchor),combination,7.4,6.432960190448314
+2024Q4,3,Disagreement gate (Chronos-2+cov anchor),combination,7.55,6.71342272069337
+2025Q1,3,Disagreement gate (Chronos-2+cov anchor),combination,6.93,6.887544251737376
+2025Q2,3,Disagreement gate (Chronos-2+cov anchor),combination,7.96,7.003305541187527
+2025Q3,3,Disagreement gate (Chronos-2+cov anchor),combination,8.23,6.880852308116448
+2025Q4,3,Disagreement gate (Chronos-2+cov anchor),combination,8.46,7.04281058229842
+2026Q1,3,Disagreement gate (Chronos-2+cov anchor),combination,7.83,6.592510365185176
+2026Q2,3,Disagreement gate (Chronos-2+cov anchor),combination,8.39,7.711347124241973
+2026Q3,3,Disagreement gate (Chronos-2+cov anchor),combination,9.95,7.422083889189432
 2019Q1,3,"Oracle (EN in 2020-22, TimesFM otherwise; infeasible)",combination,6.79,6.437115669250488
 2019Q2,3,"Oracle (EN in 2020-22, TimesFM otherwise; infeasible)",combination,6.71,7.144224643707275
 2019Q3,3,"Oracle (EN in 2020-22, TimesFM otherwise; infeasible)",combination,7.31,7.3410491943359375

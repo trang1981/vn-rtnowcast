@@ -16,7 +16,7 @@ monthly_market.csv (downloaded),vix,"CBOE VIX, monthly mean of daily values",ind
 gdp_quarterly.csv,quarter,Reference quarter,YYYYQn,,2011Q1 to 2026Q3
 gdp_quarterly.csv,gdp_yoy_first,"Real GDP growth, year-on-year, first published estimate",%,NSO quarterly socio-economic reports,Available from 2014Q1
 gdp_quarterly.csv,first_release_date,Publication date of the first estimate,date,NSO quarterly socio-economic reports,
-gdp_quarterly.csv,gdp_yoy_latest,"Real GDP growth, year-on-year, latest published vintage (as of November 2026)",%,NSO reports,Main target in the paper
+gdp_quarterly.csv,gdp_yoy_latest,"Real GDP growth, year-on-year, latest published vintage (as of November 2026)",%,NSO reports,Main benchmark target
 gdp_quarterly.csv,revision_pp,gdp_yoy_latest minus gdp_yoy_first,percentage points,,
 monthly_report_release_calendar.csv,reference_month / nso_release_date / lag_days,Publication date of each NSO monthly report (154 reports) and its lag relative to the end of the reference month,date / days,nso.gov.vn,"Until mid-2024 reports appeared at the end of the reference month, afterwards 3-6 days after it"
 nowcast_dates.csv,"quarter, h, nowcast_date, ...","Release-consistent nowcast date v(q,h) = min(end of month h, GDP first-release date - 1 day), lagged GDP quarter and last official month available at that date",,,h3_date_moved = True when the h=3 date was moved before the GDP release (22 of 31 test quarters)

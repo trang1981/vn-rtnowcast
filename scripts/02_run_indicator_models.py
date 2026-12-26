@@ -1,5 +1,5 @@
 """Re-estimate the indicator models (AR(1), U-MIDAS, DFM bridge, Elastic Net, XGBoost) on the release-consistent
-information set, 2019Q1-2026Q3, and the exact decomposition of the Elastic Net used in Fig. 3b.
+information set, 2019Q1-2026Q3, and the exact decomposition of the Elastic Net.
 Requires data/monthly_market.csv (scripts/01_download_market_data.py); with --official-only it runs the models that
 use official data only. Writes results/indicator_models_<target>.csv and compares them with baselines/.
 Usage: python scripts/02_run_indicator_models.py [--target gdp_yoy_latest|gdp_yoy_first] [--official-only]"""

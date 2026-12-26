@@ -7,7 +7,7 @@
                 15,000-40,000 dropped as errors); y/y % change.
   vix         : CBOE VIX, monthly mean of daily values (FRED series VIXCLS).
 
-Values downloaded at a later date can differ slightly from those used in the paper (data revisions, API changes);
+Values downloaded at a later date can differ slightly from those shipped in baselines/ (data revisions, API changes);
 results reproduce exactly with the series as of 26 Nov 2026. Use of each source is subject to its own terms.
 Usage: python scripts/01_download_market_data.py
 """

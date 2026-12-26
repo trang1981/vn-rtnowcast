@@ -1,4 +1,4 @@
-"""Indicator models re-estimated on an expanding window (Sect. 5 of the paper)."""
+"""Indicator models re-estimated on an expanding window."""
 import numpy as np, pandas as pd
 from sklearn.pipeline import make_pipeline
 from sklearn.impute import SimpleImputer
@@ -51,7 +51,7 @@ def run(target='gdp_yoy_latest', oos_start='2019Q1', market=True, verbose=True):
 
 def en_decomposition(target='gdp_yoy_latest', oos_start='2019Q1'):
     """Exact additive decomposition of the indicator expert (Elastic Net, official + market):
-    pred = training mean + sum_j coef_j * standardised x_j (Sect. 6.3, Fig. 3b)."""
+    pred = training mean + sum_j coef_j * standardised x_j."""
     m = load_monthly(); q = load_gdp(); y = q[target].dropna()
     qrel = pd.to_datetime(q['first_release_date']).dropna().to_dict(); rel = make_calendar(m); out = []
     for qq in [p for p in y.index if p >= pd.Period(oos_start, 'Q')]:

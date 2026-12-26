@@ -9,4 +9,4 @@ please also cite the National Statistics Office of Vietnam, the IMF and the Worl
 Third-party market series (VN-Index, USD/VND market rate, VIX) are **not** included; `scripts/01_download_market_data.py`
 downloads them from their sources, whose terms apply.
 
-The code (`vnrt/`, `scripts/`, `colab/`, `research_code/`) is released under the MIT licence (`LICENSE`).
+The code (`vnrt/`, `scripts/`, `colab/`) is released under the MIT licence (`LICENSE`).

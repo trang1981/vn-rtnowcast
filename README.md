@@ -39,21 +39,20 @@ reported as RMSE relative to AR(1) over the full sample and excluding 2020–202
 | `data/nowcast_dates.csv` | release-consistent nowcast date for every quarter and horizon |
 | `data/realtime_panel_official.csv` | ready-to-use design matrix (official block) as available at each nowcast date |
 | `data/codebook.csv`, `data/sources.csv` | variable definitions, sources and terms |
-| `baselines/` | all nowcasts used in the paper: individual models, combinations, gates, conformal gate (Vietnam, ASEAN-4, 2012–2018 hold-out), Elastic Net decomposition |
-| `vnrt/` | small Python package: information set, models, disagreement and conformal gates, tests |
+| `baselines/` | all benchmark nowcasts: individual models, combinations, gates, conformal gate (Vietnam, ASEAN-4, 2012–2018 hold-out), Elastic Net decomposition |
+| `vnrt/` | small Python package: information set, models, disagreement and conformal gates |
 | `scripts/01_download_market_data.py` | downloads the market series that are not redistributed (VN-Index, USD/VND, VIX) |
 | `scripts/02_run_indicator_models.py` | re-estimates AR(1), U-MIDAS, DFM bridge, Elastic Net and XGBoost |
-| `scripts/03_reproduce_paper.py` | reproduces the paper's tables and key numbers from `baselines/` |
+| `scripts/03_reproduce_benchmark.py` | reproduces the benchmark results from `baselines/` |
 | `colab/tsfm_nowcasts.py` | zero-shot TSFM nowcasts (TimesFM 2.5, Chronos-Bolt, Chronos-2, Moirai 2.0) on Google Colab |
-| `research_code/` | the research scripts used to build the benchmark, kept as written (absolute paths, Vietnamese comments) |
 
 ## Reproducing the benchmark results
 ```bash
 pip install -r requirements.txt
 
-# 1. Tables 1-4, false-alarm counts and the gate decomposition from the shipped nowcasts (offline, ~5 s).
+# 1. Accuracy tables, false-alarm counts and the gate decomposition from the shipped nowcasts (offline, ~5 s).
 #    The script recomputes the gated combinations from the expert nowcasts and checks them.
-python scripts/03_reproduce_paper.py
+python scripts/03_reproduce_benchmark.py
 
 # 2. Re-estimate the indicator models (needs internet for the market series; about a minute on a laptop CPU).
 python scripts/01_download_market_data.py
@@ -63,7 +62,7 @@ python scripts/02_run_indicator_models.py --official-only # no download needed
 
 # 3. TSFM nowcasts: run colab/tsfm_nowcasts.py on Google Colab (see the header of the file).
 ```
-Step 1 reproduces every number in the paper's tables exactly. Step 2 reproduced the shipped indicator nowcasts exactly
+Step 1 reproduces every shipped benchmark result exactly. Step 2 reproduced the shipped indicator nowcasts exactly
 (maximum difference 0) with the market series as downloaded on 26 Nov 2026 and scikit-learn 1.9.1; series downloaded
 later may differ slightly because of revisions, and other library versions may change the cross-validated Elastic Net.
 The TSFM nowcasts in `baselines/` were produced on Google Colab in November 2026; `colab/tsfm_nowcasts.py` is a
@@ -87,11 +86,11 @@ Train on quarters before the target quarter and evaluate on 2019Q1–2026Q3; com
 ## Caveats
 * GDP history is the latest vintage (as of November 2026); only first estimates are available as a second target, so
   revision bias is not removed. A full real-time evaluation would need a vintage archive of Vietnamese GDP.
-* TSFM checkpoints may have seen pre-release Vietnamese data during pretraining; the paper's release-date audit can
+* TSFM checkpoints may have seen pre-release Vietnamese data during pretraining; a release-date audit can
   reveal but not rule out memorisation.
 * The ASEAN-4 series come from the World Bank Global Economic Monitor with a stylised release calendar.
 * The conformal gate's bound on false openings holds under an exchangeability assumption that dependent macroeconomic
-  data need not satisfy; the paper reports the empirical rates.
+  data need not satisfy; step 1 reports the empirical rates.
 
 ## Citation
 See `CITATION.cff`. Please also cite the NSO, IMF and World Bank as sources of the underlying statistics.

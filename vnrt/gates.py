@@ -1,14 +1,14 @@
-"""FAB-Gate, FAB-Gate-C and the conformal gate FAB-Gate-CP."""
+"""Disagreement gate, Calibrated disagreement gate and the conformal gate Conformal gate."""
 import numpy as np
 
 def _sig(x): return 1 / (1 + np.exp(-x))
 def _s(x): x = np.asarray(x, float); return 1.4826 * np.median(np.abs(x)) if len(x) else np.nan                 # median absolute error
 def _madc(x): x = np.asarray(x, float); return 1.4826 * np.median(np.abs(x - np.median(x)))                   # centred MAD
 
-def fab(a, b, y, avail, variant='orig', tau=2.0, kappa=2.0, min_obs=4):
+def dgate(a, b, y, avail, variant='orig', tau=2.0, kappa=2.0, min_obs=4):
     """a: indicator nowcasts, b: anchor (TSFM) nowcasts, y: outcomes, all in time order for one horizon.
     avail[t]: number of leading outcomes already released at nowcast t (only these enter the scale).
-    variant 'orig' = FAB-Gate (eq. 1), 'calib' = FAB-Gate-C (eq. 2). Returns (nowcast, weight)."""
+    variant 'orig' = Disagreement gate (eq. 1), 'calib' = Calibrated disagreement gate (eq. 2). Returns (nowcast, weight)."""
     a, b, y = map(lambda v: np.asarray(v, float), (a, b, y)); T = len(y); w = np.full(T, .5)
     for t in range(T):
         k = avail[t]; d = a[:t] - b[:t]
