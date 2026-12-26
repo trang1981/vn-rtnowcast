@@ -1,17 +1,17 @@
 # VN-RTNowcast: a release-consistent benchmark for nowcasting Vietnam's GDP
 
 Release-consistent dataset, nowcasts and code for real-time nowcasting of Vietnam's GDP (Trần Thu Trang, Hoàng Xuân Hiển,
-Ngô Thị Thu Trang, Nguyễn Hà Nam). Since v2.0.0 it also contains the replication package of the paper described below.
+Ngô Thị Thu Trang, Nguyễn Hà Nam), with the replication package of the paper described below.
 
-DOI: [10.5281/zenodo.24617130](https://doi.org/10.5281/zenodo.24617130) (v1.0.0; v2.0.0: [10.5281/zenodo.24858819](https://doi.org/10.5281/zenodo.24858819); all versions, always resolving to the latest: [10.5281/zenodo.24617129](https://doi.org/10.5281/zenodo.24617129)) · Data: CC BY 4.0 · Code: MIT
+DOI: [10.5281/zenodo.24617129](https://doi.org/10.5281/zenodo.24617129) · Data: CC BY 4.0 · Code: MIT
 
-## New in v2.0.0 (documentation updated in v2.0.1; v2.0.2 adds the leaky-refit and evaluation-window scripts): point-in-time timing audit
-The folder [`paper_two_tier_audit/`](paper_two_tier_audit/) contains the code, the source-verified NSO publication-date
+## Point-in-time timing audit
+The folder [`paper_timing_audit/`](paper_timing_audit/) contains the code, the source-verified NSO publication-date
 ledger (142 monthly reports) and the experiments of the paper *Accuracy Cannot Certify Timing: An Executable Point-in-Time Audit for Temporal Leakage in Machine Learning on Official Statistics* (same authors, submitted to ICCS 2027). See
-[`paper_two_tier_audit/README.md`](paper_two_tier_audit/README.md) to run it, and
-[`paper_two_tier_audit/colab_replication.ipynb`](paper_two_tier_audit/colab_replication.ipynb) for Google Colab.
+[`paper_timing_audit/README.md`](paper_timing_audit/README.md) to run it, and
+[`paper_timing_audit/colab_replication.ipynb`](paper_timing_audit/colab_replication.ipynb) for Google Colab.
 NSO report pages, Philadelphia Fed workbooks and market series are not redistributed; `fetch_sources.py` downloads them.
-Everything below describes the v1.0.0 benchmark, which is unchanged.
+The rest of this page describes the benchmark data and code at the repository root.
 
 ## What the benchmark is
 A pseudo-real-time dataset and protocol for nowcasting Vietnam's year-on-year real GDP growth. Every nowcast uses only
@@ -45,9 +45,9 @@ reported as RMSE relative to AR(1) over the full sample and excluding 2020–202
 | `scripts/02_run_indicator_models.py` | re-estimates AR(1), U-MIDAS, DFM bridge, Elastic Net and XGBoost |
 | `scripts/03_reproduce_paper.py` | reproduces the paper's tables and key numbers from `baselines/` |
 | `colab/tsfm_nowcasts.py` | zero-shot TSFM nowcasts (TimesFM 2.5, Chronos-Bolt, Chronos-2, Moirai 2.0) on Google Colab |
-| `research_code/` | the original research scripts, unchanged, for transparency (absolute paths, Vietnamese comments) |
+| `research_code/` | the research scripts used to build the benchmark, kept as written (absolute paths, Vietnamese comments) |
 
-## Reproducing the v1.0.0 benchmark results
+## Reproducing the benchmark results
 ```bash
 pip install -r requirements.txt
 

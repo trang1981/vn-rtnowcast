@@ -4,11 +4,11 @@ data/monthly_market.csv
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
-# paper_two_tier_audit: third-party sources (downloaded by fetch_sources.py) and generated outputs
-paper_two_tier_audit/**/external/nso/reports/*.html
-paper_two_tier_audit/**/external/philly/*.xlsx
-paper_two_tier_audit/**/data/monthly_market.csv
-paper_two_tier_audit/replication_logs/
-paper_two_tier_audit/extras_v5_results/
-paper_two_tier_audit/changed_sources.txt
-paper_two_tier_audit/replication_report.json
+# paper_timing_audit: third-party sources (downloaded by fetch_sources.py) and generated outputs
+paper_timing_audit/**/external/nso/reports/*.html
+paper_timing_audit/**/external/philly/*.xlsx
+paper_timing_audit/**/data/monthly_market.csv
+paper_timing_audit/replication_logs/
+paper_timing_audit/experiments_results/
+paper_timing_audit/changed_sources.txt
+paper_timing_audit/replication_report.json
