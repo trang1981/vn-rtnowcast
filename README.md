@@ -1,11 +1,11 @@
 # VN-RTNowcast: a release-consistent benchmark for nowcasting Vietnam's GDP
 
-Data and code for the paper *Knowing When to Trust a Foundation Model: A Disagreement-Gated Hybrid of Zero-Shot and
-Indicator-Based Learners for Real-Time GDP Nowcasting* (Trần Thu Trang, Hoàng Xuân Hiển, Ngô Thị Thu Trang, Nguyễn Hà Nam, submitted to ICCS 2027).
+Release-consistent dataset, nowcasts and code for real-time nowcasting of Vietnam's GDP (Trần Thu Trang, Hoàng Xuân Hiển,
+Ngô Thị Thu Trang, Nguyễn Hà Nam). Since v2.0.0 it also contains the replication package of the paper described below.
 
 DOI: [10.5281/zenodo.24617130](https://doi.org/10.5281/zenodo.24617130) (v1.0.0; v2.0.0: [10.5281/zenodo.24858819](https://doi.org/10.5281/zenodo.24858819); all versions, always resolving to the latest: [10.5281/zenodo.24617129](https://doi.org/10.5281/zenodo.24617129)) · Data: CC BY 4.0 · Code: MIT
 
-## New in v2.0.0 (documentation updated in v2.0.1): point-in-time timing audit
+## New in v2.0.0 (documentation updated in v2.0.1; v2.0.2 adds the leaky-refit and evaluation-window scripts): point-in-time timing audit
 The folder [`paper_two_tier_audit/`](paper_two_tier_audit/) contains the code, the source-verified NSO publication-date
 ledger (142 monthly reports) and the experiments of the paper *Accuracy Cannot Certify Timing: An Executable Point-in-Time Audit for Temporal Leakage in Machine Learning on Official Statistics* (same authors, submitted to ICCS 2027). See
 [`paper_two_tier_audit/README.md`](paper_two_tier_audit/README.md) to run it, and
@@ -40,19 +40,19 @@ reported as RMSE relative to AR(1) over the full sample and excluding 2020–202
 | `data/realtime_panel_official.csv` | ready-to-use design matrix (official block) as available at each nowcast date |
 | `data/codebook.csv`, `data/sources.csv` | variable definitions, sources and terms |
 | `baselines/` | all nowcasts used in the paper: individual models, combinations, gates, conformal gate (Vietnam, ASEAN-4, 2012–2018 hold-out), Elastic Net decomposition |
-| `vnrt/` | small Python package: information set, models, gates (FAB-Gate, FAB-Gate-C, FAB-Gate-CP), tests |
+| `vnrt/` | small Python package: information set, models, disagreement and conformal gates, tests |
 | `scripts/01_download_market_data.py` | downloads the market series that are not redistributed (VN-Index, USD/VND, VIX) |
 | `scripts/02_run_indicator_models.py` | re-estimates AR(1), U-MIDAS, DFM bridge, Elastic Net and XGBoost |
 | `scripts/03_reproduce_paper.py` | reproduces the paper's tables and key numbers from `baselines/` |
 | `colab/tsfm_nowcasts.py` | zero-shot TSFM nowcasts (TimesFM 2.5, Chronos-Bolt, Chronos-2, Moirai 2.0) on Google Colab |
 | `research_code/` | the original research scripts, unchanged, for transparency (absolute paths, Vietnamese comments) |
 
-## Reproducing the paper
+## Reproducing the v1.0.0 benchmark results
 ```bash
 pip install -r requirements.txt
 
 # 1. Tables 1-4, false-alarm counts and the gate decomposition from the shipped nowcasts (offline, ~5 s).
-#    The script recomputes FAB-Gate, FAB-Gate-C and FAB-Gate-CP from the expert nowcasts and checks them.
+#    The script recomputes the gated combinations from the expert nowcasts and checks them.
 python scripts/03_reproduce_paper.py
 
 # 2. Re-estimate the indicator models (needs internet for the market series; about a minute on a laptop CPU).

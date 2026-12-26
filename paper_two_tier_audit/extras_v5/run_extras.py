@@ -44,6 +44,9 @@ def main():
     shutil.copy(OUT/"two_tier_injection.csv", OUT/"detect.csv")
     shutil.copy(OUT/"two_tier_injection_preds.npy", OUT/"detect_preds.npy")
     run([EX/"family_summary.py", OUT, "elastic_net,ridge,random_forest,gradient_boosting"])
+    # V6.19 (package v2.0.2): Elastic Net leaky refit (Table 3) and evaluation-window sensitivity (without 2020-2022).
+    run([EX/"leaky_refit.py", ROOT, OUT/"leaky_refit.csv"])
+    run([EX/"window_sensitivity.py", OUT])
     run([EX/"us_two_tier.py", ROOT, OUT/"us_two_tier.csv"])
     run([EX/"imf_protocol_audit.py", ROOT, OUT/"imf"])
     print("DONE: results and logs in", OUT)

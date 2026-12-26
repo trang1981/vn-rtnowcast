@@ -2,7 +2,7 @@
 
 Code, publication-date ledgers and results for the paper
 
-> Tran Thu Trang, Hoang Xuan Hien, Ngo Thi Thu Trang, Nguyen Ha Nam. *Accuracy Cannot Certify Timing: An Executable Point-in-Time Audit for Temporal Leakage in Machine Learning on Official Statistics.* Submitted to ICCS 2027.
+> Thu Trang Tran, Xuan Hien Hoang, Thi Thu Trang Ngo, Ha Nam Nguyen. *Accuracy Cannot Certify Timing: An Executable Point-in-Time Audit for Temporal Leakage in Machine Learning on Official Statistics.* Submitted to ICCS 2027.
 
 The package rebuilds the source-verified publication ledger for Vietnam (142 NSO monthly reports), the as-of assertion on every consumed value, the 18-value source recovery, the injected-leakage experiments in four model families, the secondary horizon diagnostic, the US ALFRED replay and the audit of a published quarter-end protocol, and checks the results against frozen reference values.
 
@@ -15,7 +15,7 @@ python -m venv .venv && . .venv/bin/activate
 python -m pip install -r requirements-tested.txt
 python fetch_sources.py          # needs internet: publisher pages are not redistributed (see below)
 python run_clean.py              # ~2 min, prints "PASS V4.8" (internal check label) after 538 numerical checks
-python extras_v5/run_extras.py   # ~20 min, injected leakage, model families, US replay, quarter-end audit, forward-chaining (Figs. 1-2, Table 3, Sects. 5.3-5.6 and 6)
+python extras_v5/run_extras.py   # ~20 min, injected leakage, model families, leaky refit, window sensitivity, US replay, quarter-end audit, forward-chaining (Figs. 1-2, Table 3, Sects. 5.3-5.6 and 6)
 ```
 
 `colab_replication.ipynb` runs the same steps on Google Colab.
@@ -43,7 +43,7 @@ The ALFRED-derived US files in `work_v47/analysis_release_audit/external/us_dail
 | `work_v47/repo/vn-rtnowcast-main/` | Original source, Vietnam data, 710-cell ledger, archived expert predictions |
 | `work_v47/analysis_release_audit/` | Original as-of audit, US day-level audit, ALFRED vintages and agency date cross-check |
 | `run_p1_p5_v47.py`, `p5_*.py`, `adjudicate_p5_18.py` | Baselines, timing controls, source recovery, amended replay, gate stress, source-paragraph check |
-| `extras_v5/` | Proposition 1 quantities, injected leakage (`two_tier_injection.py`), horizon diagnostic (`tier1_screen.py`; "Tier 1" in file names), model families, US replay, quarter-end protocol audit, forward-chaining tuning, figures |
+| `extras_v5/` | Proposition 1 quantities, injected leakage (`two_tier_injection.py`), Elastic Net leaky refit (`leaky_refit.py`), evaluation-window sensitivity (`window_sensitivity.py`), horizon diagnostic (`tier1_screen.py`; "Tier 1" in file names), model families, US replay, quarter-end protocol audit, forward-chaining tuning, figures |
 | `documentation/P5_source_review_VI.md` | Paragraph-level review of the 18 recovered values (Vietnamese) |
 | `PAPER_OUTPUT_MAP.md` | Map from each table and figure of the paper to the generated files |
 
