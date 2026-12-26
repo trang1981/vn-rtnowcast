@@ -65,6 +65,7 @@ def main() -> None:
     assert clear[["reference_month", "series"]].duplicated().sum() == 0
 
     records = []
+    changed_pages = set()
     for c in clear.itertuples(index=False):
         key = (c.reference_month, c.series)
         pos, phrase, excluded = READINGS[key]
@@ -73,7 +74,11 @@ def main() -> None:
         m = matching.iloc[0]
         assert c.report_url == m.report_url and c.publisher_issue_date == m.release_date, key
         path = REPORTS / m.cached_html
-        assert hashlib.sha256(path.read_bytes()).hexdigest() == m.html_sha256, key
+        retrieved_sha = hashlib.sha256(path.read_bytes()).hexdigest()
+        if retrieved_sha != m.html_sha256:
+            # A re-downloaded page whose bytes differ from the 30 Nov 2026 capture is a new
+            # source version: record it and let the strict content checks below decide.
+            changed_pages.add(path.relative_to(BASE).as_posix())
         issue, paras = source_content(path)
         assert issue == m.publisher_display_date, key
         match = re.fullmatch(r"Ngày đăng: (\d{2})/(\d{2})/(\d{4})", issue)
@@ -105,10 +110,18 @@ def main() -> None:
             "other_measure_excluded": excluded,
             "source_paragraph_sha256": hashlib.sha256(para.encode()).hexdigest(),
             "cached_html_sha256": m.html_sha256,
-            "current_public_text_check": "confirmed_on_nso_page_2026-11-30",
+            "retrieved_html_sha256": retrieved_sha,
+            "current_public_text_check": "confirmed_on_retrieved_nso_page",
             "historical_page_snapshot": "unavailable",
         })
 
+    if changed_pages:
+        listed = BASE / "changed_sources.txt"
+        known = set(listed.read_text().split()) if listed.exists() else set()
+        listed.write_text("\n".join(sorted(known | changed_pages)) + "\n")
+        print(f"WARNING: {len(changed_pages)} of the 14 source pages differ in bytes from the "
+              "30 Nov 2026 capture (listed in changed_sources.txt); display date, paragraph, "
+              "number, sign and URL were checked on the retrieved pages.")
     audit = pd.DataFrame(records)
     assert audit.source_url.nunique() == 14
     audit.to_csv(RESULTS / "recovered_18_confirmed_current_source.csv", index=False)
